@@ -37,6 +37,27 @@ I care about dataflow, failure modes, efficiency and systems that remain underst
 
 ---
 
+## Industrial tools
+
+Ten free, MIT-licensed command-line tools for plant and machine data, one question each. Each reads a file you already have and writes one HTML report. Windows, Linux and macOS. Version 0.1.0, checked on synthetic data so far. Made by Yunus Emre Vurgun & Fable 5.2.
+
+| Tool | Question it answers |
+|---|---|
+| **[tripsleuth](https://github.com/yunusemrejr/tripsleuth)** | After a plant trip, which measurement went wrong first? |
+| **[stepdrift](https://github.com/yunusemrejr/stepdrift)** | Which step of the machine cycle is getting slower? |
+| **[swingtune](https://github.com/yunusemrejr/swingtune)** | Which historian compression deadband is safe for each tag? |
+| **[fit2st](https://github.com/yunusemrejr/fit2st)** | Can past data become readable IEC 61131-3 Structured Text for a PLC? |
+| **[cyclejitter](https://github.com/yunusemrejr/cyclejitter)** | Do the devices talk on time? Jitter and lost frames from a Wireshark capture. |
+| **[stopsift](https://github.com/yunusemrejr/stopsift)** | How long did the machine really run, and how often did it stop briefly? |
+| **[taggrammar](https://github.com/yunusemrejr/taggrammar)** | Which tag names break the naming pattern, and which old name is which new one? |
+| **[trialscout](https://github.com/yunusemrejr/trialscout)** | Which machine settings should I try next? |
+| **[tagtwins](https://github.com/yunusemrejr/tagtwins)** | Which tags read the same sensor under two names? |
+| **[clockmend](https://github.com/yunusemrejr/clockmend)** | How far apart are the clocks of two recordings? |
+
+Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C and C++).
+
+---
+
 ## Selected projects
 
 | Project | Description | Stack |
