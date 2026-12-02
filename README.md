@@ -94,14 +94,14 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | Yunus Pi is a heavily customized harness experience built on top of a forked Pi harness (pi.dev). It uses patches, extensions, skills, special workflows, tools, custom provider ... | JavaScript | 2 | 2026-12-01 |
-| [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-11-30 |
-| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-11-30 |
-| [Franok](https://github.com/yunusemrejr/Franok) | An English–Turkish language model trained from scratch, with a WebAssembly runtime and an Ubuntu chat app. | Python | 0 | 2026-11-28 |
-| [kiwibro](https://github.com/yunusemrejr/kiwibro) | - | Python | 0 | 2026-11-27 |
-| [yunusemrevurgun-com](https://github.com/yunusemrejr/yunusemrevurgun-com) | my personal website | HTML | 1 | 2026-11-22 |
-| [dataclean](https://github.com/yunusemrejr/dataclean) | A small GTK 4 app (C) that shows where your disk space goes and helps you free it safely. | C | 0 | 2026-11-11 |
-| [relu-chat](https://github.com/yunusemrejr/relu-chat) | On-device, browser-based, open-source chatbots. Your conversations never leave your computer — no servers, no tracking, no LLMs. | HTML | 1 | 2026-10-30 |
+| [awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality) | A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimo... | N/A | 0 | 2026-12-02 |
+| [awesome-structured-text](https://github.com/yunusemrejr/awesome-structured-text) | A curated list of awesome structured text (IEC 61131-3) resources. | N/A | 0 | 2026-12-02 |
+| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-02 |
+| [clockmend](https://github.com/yunusemrejr/clockmend) | Works out how far two plant clocks disagree and drift, from the data itself, and puts both records on one clock. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
+| [tagtwins](https://github.com/yunusemrejr/tagtwins) | Finds tags that silently read the same sensor: exact, rescaled and delayed copies in a historian export. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
+| [trialscout](https://github.com/yunusemrejr/trialscout) | Suggests the next machine setting to try from a CSV of past trials. Bayesian optimisation without code. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
+| [taggrammar](https://github.com/yunusemrejr/taggrammar) | Learns a plant's tag naming pattern, flags typos and near-duplicates, and matches old tag names to new ones for migrations. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
+| [stopsift](https://github.com/yunusemrejr/stopsift) | Real running time, cycle time and micro-stops of a machine from one logged signal. No MES, no PLC connection. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
 <!-- RECENT_UPDATED_END -->
 
 <br/>
@@ -111,14 +111,14 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Created |
 |---------|-------------|----------|----|---------|
-| [Franok](https://github.com/yunusemrejr/Franok) | An English–Turkish language model trained from scratch, with a WebAssembly runtime and an Ubuntu chat app. | Python | 0 | 2026-11-18 |
-| [kiwibro](https://github.com/yunusemrejr/kiwibro) | - | Python | 0 | 2026-10-21 |
-| [dataclean](https://github.com/yunusemrejr/dataclean) | A small GTK 4 app (C) that shows where your disk space goes and helps you free it safely. | C | 0 | 2026-10-02 |
-| [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-09-29 |
-| [minispaceshooter](https://github.com/yunusemrejr/minispaceshooter) | a linux-native C/C++ space shooter game with ML support and forever levels. | C++ | 0 | 2026-09-20 |
-| [pocketharness](https://github.com/yunusemrejr/pocketharness) | pocket-size agentic harness. super small. Written in pure C++. For Linux. | C++ | 3 | 2026-09-15 |
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | Yunus Pi is a heavily customized harness experience built on top of a forked Pi harness (pi.dev). It uses patches, extensions, skills, special workflows, tools, custom provider ... | JavaScript | 2 | 2026-09-10 |
-| [minimario](https://github.com/yunusemrejr/minimario) | A tiny side-scrolling platformer where the entire game simulation is a freestanding C++ core compiled to WebAssembly: player physics, procedural levels, enemies, particles, even... | C++ | 0 | 2026-09-02 |
+| [awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality) | A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimo... | N/A | 0 | 2026-12-02 |
+| [awesome-structured-text](https://github.com/yunusemrejr/awesome-structured-text) | A curated list of awesome structured text (IEC 61131-3) resources. | N/A | 0 | 2026-12-02 |
+| [plantbench](https://github.com/yunusemrejr/plantbench) | Shared foundation of ten small plant-floor tools: plant CSV reader, numerics in C and C++, self-contained HTML reports. | Rust | 0 | 2026-12-02 |
+| [clockmend](https://github.com/yunusemrejr/clockmend) | Works out how far two plant clocks disagree and drift, from the data itself, and puts both records on one clock. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
+| [tagtwins](https://github.com/yunusemrejr/tagtwins) | Finds tags that silently read the same sensor: exact, rescaled and delayed copies in a historian export. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
+| [trialscout](https://github.com/yunusemrejr/trialscout) | Suggests the next machine setting to try from a CSV of past trials. Bayesian optimisation without code. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
+| [taggrammar](https://github.com/yunusemrejr/taggrammar) | Learns a plant's tag naming pattern, flags typos and near-duplicates, and matches old tag names to new ones for migrations. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
+| [stopsift](https://github.com/yunusemrejr/stopsift) | Real running time, cycle time and micro-stops of a machine from one logged signal. No MES, no PLC connection. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
 <!-- RECENT_CREATED_END -->
 
 ---
@@ -143,6 +143,6 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 <br/>
 
-<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-01<!-- PROFILE_UPDATED_END --></sub>
+<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-02<!-- PROFILE_UPDATED_END --></sub>
 
 </div>
