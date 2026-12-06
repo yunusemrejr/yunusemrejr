@@ -94,13 +94,13 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
-| [awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality) | A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimo... | N/A | 0 | 2026-12-05 |
-| [yunusemrevurgun-com](https://github.com/yunusemrejr/yunusemrevurgun-com) | my personal website | HTML | 1 | 2026-12-05 |
+| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 2 | 2026-12-06 |
 | [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-12-05 |
+| [yunusemrevurgun-com](https://github.com/yunusemrejr/yunusemrevurgun-com) | my personal website | HTML | 1 | 2026-12-05 |
+| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-05 |
+| [awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality) | A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimo... | N/A | 0 | 2026-12-05 |
 | [Franok](https://github.com/yunusemrejr/Franok) | An English–Turkish language model trained from scratch, with a WebAssembly runtime and an Ubuntu chat app. | Python | 0 | 2026-12-04 |
 | [kiwibro](https://github.com/yunusemrejr/kiwibro) | - | Python | 0 | 2026-12-04 |
-| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-04 |
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 2 | 2026-12-03 |
 | [awesome-structured-text](https://github.com/yunusemrejr/awesome-structured-text) | A curated list of awesome structured text (IEC 61131-3) resources. | N/A | 0 | 2026-12-02 |
 <!-- RECENT_UPDATED_END -->
 
@@ -143,6 +143,6 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 <br/>
 
-<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-05<!-- PROFILE_UPDATED_END --></sub>
+<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-06<!-- PROFILE_UPDATED_END --></sub>
 
 </div>
