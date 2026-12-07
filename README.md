@@ -94,14 +94,14 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 2 | 2026-12-06 |
-| [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-12-05 |
-| [yunusemrevurgun-com](https://github.com/yunusemrejr/yunusemrevurgun-com) | my personal website | HTML | 1 | 2026-12-05 |
-| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-05 |
+| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 2 | 2026-12-07 |
+| [the-nerd-game](https://github.com/yunusemrejr/the-nerd-game) | A free, open-source 3D adventure where the math, physics and computer science are the island. Rust + WebAssembly + WebGL2, every sound, shape and font made in code. | Rust | 0 | 2026-12-06 |
+| [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-12-06 |
+| [yunusemrevurgun-com](https://github.com/yunusemrejr/yunusemrevurgun-com) | my personal website | HTML | 1 | 2026-12-06 |
+| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-06 |
 | [awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality) | A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimo... | N/A | 0 | 2026-12-05 |
 | [Franok](https://github.com/yunusemrejr/Franok) | An English–Turkish language model trained from scratch, with a WebAssembly runtime and an Ubuntu chat app. | Python | 0 | 2026-12-04 |
 | [kiwibro](https://github.com/yunusemrejr/kiwibro) | - | Python | 0 | 2026-12-04 |
-| [awesome-structured-text](https://github.com/yunusemrejr/awesome-structured-text) | A curated list of awesome structured text (IEC 61131-3) resources. | N/A | 0 | 2026-12-02 |
 <!-- RECENT_UPDATED_END -->
 
 <br/>
@@ -111,6 +111,7 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Created |
 |---------|-------------|----------|----|---------|
+| [the-nerd-game](https://github.com/yunusemrejr/the-nerd-game) | A free, open-source 3D adventure where the math, physics and computer science are the island. Rust + WebAssembly + WebGL2, every sound, shape and font made in code. | Rust | 0 | 2026-12-06 |
 | [awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality) | A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimo... | N/A | 0 | 2026-12-02 |
 | [awesome-structured-text](https://github.com/yunusemrejr/awesome-structured-text) | A curated list of awesome structured text (IEC 61131-3) resources. | N/A | 0 | 2026-12-02 |
 | [plantbench](https://github.com/yunusemrejr/plantbench) | Shared foundation of ten small plant-floor tools: plant CSV reader, numerics in C and C++, self-contained HTML reports. | Rust | 0 | 2026-12-02 |
@@ -118,7 +119,6 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 | [tagtwins](https://github.com/yunusemrejr/tagtwins) | Finds tags that silently read the same sensor: exact, rescaled and delayed copies in a historian export. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
 | [trialscout](https://github.com/yunusemrejr/trialscout) | Suggests the next machine setting to try from a CSV of past trials. Bayesian optimisation without code. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
 | [taggrammar](https://github.com/yunusemrejr/taggrammar) | Learns a plant's tag naming pattern, flags typos and near-duplicates, and matches old tag names to new ones for migrations. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
-| [stopsift](https://github.com/yunusemrejr/stopsift) | Real running time, cycle time and micro-stops of a machine from one logged signal. No MES, no PLC connection. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
 <!-- RECENT_CREATED_END -->
 
 ---
@@ -143,6 +143,6 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 <br/>
 
-<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-06<!-- PROFILE_UPDATED_END --></sub>
+<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-07<!-- PROFILE_UPDATED_END --></sub>
 
 </div>
