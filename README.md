@@ -94,11 +94,11 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-08 |
-| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-07 |
+| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-09 |
+| [yunusemrevurgun-com](https://github.com/yunusemrejr/yunusemrevurgun-com) | my personal website | HTML | 1 | 2026-12-08 |
+| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-08 |
 | [the-nerd-game](https://github.com/yunusemrejr/the-nerd-game) | A free, open-source 3D adventure where the math, physics and computer science are the island. Rust + WebAssembly + WebGL2, every sound, shape and font made in code. | Rust | 0 | 2026-12-06 |
 | [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-12-06 |
-| [yunusemrevurgun-com](https://github.com/yunusemrejr/yunusemrevurgun-com) | my personal website | HTML | 1 | 2026-12-06 |
 | [awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality) | A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimo... | N/A | 0 | 2026-12-05 |
 | [Franok](https://github.com/yunusemrejr/Franok) | An English–Turkish language model trained from scratch, with a WebAssembly runtime and an Ubuntu chat app. | Python | 0 | 2026-12-04 |
 | [kiwibro](https://github.com/yunusemrejr/kiwibro) | - | Python | 0 | 2026-12-04 |
@@ -143,6 +143,6 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 <br/>
 
-<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-08<!-- PROFILE_UPDATED_END --></sub>
+<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-09<!-- PROFILE_UPDATED_END --></sub>
 
 </div>
