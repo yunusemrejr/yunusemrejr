@@ -94,14 +94,14 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
+| [networkpanda](https://github.com/yunusemrejr/networkpanda) | Cyberpunk Linux network monitor and traffic classifier with built-in ML. Rust + C + C++. | Rust | 0 | 2026-12-14 |
+| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-14 |
+| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-13 |
 | [Franok](https://github.com/yunusemrejr/Franok) | An English–Turkish language model trained from scratch, with a WebAssembly runtime and an Ubuntu chat app. | Python | 0 | 2026-12-13 |
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-13 |
-| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-12 |
 | [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-12-12 |
 | [kiwibro](https://github.com/yunusemrejr/kiwibro) | - | Python | 0 | 2026-12-12 |
-| [tripsleuth](https://github.com/yunusemrejr/tripsleuth) | After a plant trip, find which signal moved first. Reads a historian CSV, ranks the earliest changes and writes an HTML report. Windows, Linux, macOS. | Rust | 0 | 2026-12-11 |
 | [plantbench](https://github.com/yunusemrejr/plantbench) | Shared foundation of ten small plant-floor tools: plant CSV reader, numerics in C and C++, self-contained HTML reports. | Rust | 0 | 2026-12-11 |
-| [tagtwins](https://github.com/yunusemrejr/tagtwins) | Finds tags that silently read the same sensor: exact, rescaled and delayed copies in a historian export. Windows, Linux, macOS. | Rust | 0 | 2026-12-11 |
+| [tripsleuth](https://github.com/yunusemrejr/tripsleuth) | After a plant trip, find which signal moved first. Reads a historian CSV, ranks the earliest changes and writes an HTML report. Windows, Linux, macOS. | Rust | 0 | 2026-12-11 |
 <!-- RECENT_UPDATED_END -->
 
 <br/>
@@ -111,6 +111,7 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Created |
 |---------|-------------|----------|----|---------|
+| [networkpanda](https://github.com/yunusemrejr/networkpanda) | Cyberpunk Linux network monitor and traffic classifier with built-in ML. Rust + C + C++. | Rust | 0 | 2026-12-14 |
 | [FreakyChat](https://github.com/yunusemrejr/FreakyChat) | Minimalist, colorful, animated Linux TUI chat app with a custom C++20 SIMD + Rust engine for Ryzen CPU edge models (Basil-1B diffusion & Nanbeige4.3-3B looped) | Rust | 0 | 2026-12-10 |
 | [the-nerd-game](https://github.com/yunusemrejr/the-nerd-game) | A free, open-source 3D adventure where the math, physics and computer science are the island. Rust + WebAssembly + WebGL2, every sound, shape and font made in code. | Rust | 0 | 2026-12-06 |
 | [awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality) | A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimo... | N/A | 0 | 2026-12-02 |
@@ -118,7 +119,6 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 | [plantbench](https://github.com/yunusemrejr/plantbench) | Shared foundation of ten small plant-floor tools: plant CSV reader, numerics in C and C++, self-contained HTML reports. | Rust | 0 | 2026-12-02 |
 | [clockmend](https://github.com/yunusemrejr/clockmend) | Works out how far two plant clocks disagree and drift, from the data itself, and puts both records on one clock. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
 | [tagtwins](https://github.com/yunusemrejr/tagtwins) | Finds tags that silently read the same sensor: exact, rescaled and delayed copies in a historian export. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
-| [trialscout](https://github.com/yunusemrejr/trialscout) | Suggests the next machine setting to try from a CSV of past trials. Bayesian optimisation without code. Windows, Linux, macOS. | Rust | 0 | 2026-12-02 |
 <!-- RECENT_CREATED_END -->
 
 ---
@@ -143,6 +143,6 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 <br/>
 
-<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-13<!-- PROFILE_UPDATED_END --></sub>
+<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-14<!-- PROFILE_UPDATED_END --></sub>
 
 </div>
