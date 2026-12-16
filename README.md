@@ -94,14 +94,14 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
+| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-15 |
+| [FreakyChat](https://github.com/yunusemrejr/FreakyChat) | Minimalist, colorful, animated Linux TUI chat app with a custom C++20 SIMD + Rust engine for Ryzen CPU edge models (Basil-1B diffusion & Nanbeige4.3-3B looped) | Rust | 0 | 2026-12-15 |
+| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-14 |
 | [networkpanda](https://github.com/yunusemrejr/networkpanda) | Cyberpunk Linux network monitor and traffic classifier with built-in ML. Rust + C + C++. | Rust | 0 | 2026-12-14 |
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-14 |
-| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-13 |
 | [Franok](https://github.com/yunusemrejr/Franok) | An English–Turkish language model trained from scratch, with a WebAssembly runtime and an Ubuntu chat app. | Python | 0 | 2026-12-13 |
 | [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-12-12 |
 | [kiwibro](https://github.com/yunusemrejr/kiwibro) | - | Python | 0 | 2026-12-12 |
 | [plantbench](https://github.com/yunusemrejr/plantbench) | Shared foundation of ten small plant-floor tools: plant CSV reader, numerics in C and C++, self-contained HTML reports. | Rust | 0 | 2026-12-11 |
-| [tripsleuth](https://github.com/yunusemrejr/tripsleuth) | After a plant trip, find which signal moved first. Reads a historian CSV, ranks the earliest changes and writes an HTML report. Windows, Linux, macOS. | Rust | 0 | 2026-12-11 |
 <!-- RECENT_UPDATED_END -->
 
 <br/>
@@ -143,6 +143,6 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 <br/>
 
-<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-14<!-- PROFILE_UPDATED_END --></sub>
+<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-16<!-- PROFILE_UPDATED_END --></sub>
 
 </div>
