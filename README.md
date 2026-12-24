@@ -94,8 +94,8 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
-| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-22 |
-| [networkpanda](https://github.com/yunusemrejr/networkpanda) | Cyberpunk Linux network monitor and traffic classifier with built-in ML. Rust + C + C++. | Rust | 0 | 2026-12-22 |
+| [networkpanda](https://github.com/yunusemrejr/networkpanda) | Cyberpunk Linux network monitor and traffic classifier with built-in ML. Rust + C + C++. | Rust | 0 | 2026-12-24 |
+| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-23 |
 | [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-21 |
 | [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-12-20 |
 | [FreakyChat](https://github.com/yunusemrejr/FreakyChat) | Minimalist, colorful, animated Linux TUI chat app with a custom C++20 SIMD + Rust engine for Ryzen CPU edge models (Basil-1B diffusion & Nanbeige4.3-3B looped) | Rust | 0 | 2026-12-15 |
@@ -143,6 +143,6 @@ Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C
 
 <br/>
 
-<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-23<!-- PROFILE_UPDATED_END --></sub>
+<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-24<!-- PROFILE_UPDATED_END --></sub>
 
 </div>
