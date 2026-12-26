@@ -23,7 +23,7 @@
     <rect x="21" y="24" width="6" height="7" fill="#FFD026"/>
   </g>
   <text x="86" y="48" class="sans" font-size="26" font-weight="800" fill="#00F0FF">AskMe</text>
-  <text x="86" y="70" class="sans" font-size="14" font-weight="700" fill="#FF2E93">Pure Rust · 0 Crates · 830 KB Binary</text>
+  <text x="86" y="70" class="sans" font-size="14" font-weight="700" fill="#FF85C0">Pure Rust · 0 Crates · 830 KB Binary</text>
   <text x="22" y="112" class="sans" font-size="15.5" fill="#E2E8F0">Local-first multimodal semantic search across</text>
   <text x="22" y="135" class="sans" font-size="15.5" fill="#E2E8F0">PDFs, Office, code, images, audio &amp; video</text>
   <text x="22" y="158" class="sans" font-size="15.5" fill="#94A3B8">with custom pure-Rust edge neural networks.</text>

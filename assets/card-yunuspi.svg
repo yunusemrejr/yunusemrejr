@@ -21,7 +21,7 @@
     <rect x="34" y="36" width="10" height="8" fill="#00F0FF"/>
   </g>
   <text x="86" y="48" class="sans" font-size="26" font-weight="800" fill="#FF2E93">YunusPi</text>
-  <text x="86" y="70" class="sans" font-size="14" font-weight="700" fill="#C084FC">JavaScript · WebAssembly · C++</text>
+  <text x="86" y="70" class="sans" font-size="14" font-weight="700" fill="#E9D5FF">JavaScript · WebAssembly · C++</text>
   <text x="22" y="112" class="sans" font-size="15.5" fill="#E2E8F0">Independent agentic coding harness with a</text>
   <text x="22" y="135" class="sans" font-size="15.5" fill="#E2E8F0">desktop workspace, CLI, project memory,</text>
   <text x="22" y="158" class="sans" font-size="15.5" fill="#A3B8BC">custom tools &amp; subagent coordination.</text>

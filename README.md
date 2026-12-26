@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-v2.svg" alt="Yunus Emre Vurgun — Pixel-Art Cyber Penguin and 205-Repo Neon Logits" width="100%"/>
+<img src="assets/hero-v3.svg" alt="Yunus Emre Vurgun — Pixel-Art Cyber Penguin and 205-Repo Neon Logits" width="100%"/>
 
 <br/><br/>
 
@@ -12,9 +12,7 @@
 
 </div>
 
-<br/>
-<img src="assets/neon-divider.svg" alt="" width="100%"/>
-<br/>
+---
 
 ## Flagship Builds
 
@@ -29,16 +27,16 @@
 
 ### More Selected Systems, AI/ML & Linux Builds
 
-| Project | Focus | Stack |
-|---|---|---|
-| **[computer-watch](https://github.com/yunusemrejr/computer-watch)** | Linux-native system monitor with an early-2000s minimalist GUI (*Penguin Apps*) | Pure C |
-| **[networkpanda](https://github.com/yunusemrejr/networkpanda)** | Cyberpunk Linux network monitor and traffic classifier with built-in ML | Rust / C / C++ |
-| **[PocketHarness](https://github.com/yunusemrejr/pocketharness)** | Pocket-sized Linux-native agentic coding harness | Pure C++ |
-| **[Franok](https://github.com/yunusemrejr/Franok)** | English–Turkish language model trained from scratch, with WASM runtime & Ubuntu chat app | Python / WASM |
-| **[MATSIMU](https://github.com/yunusemrejr/matsimu)** | High-performance molecular dynamics simulation engine | C++17 |
-| **[MemGuard](https://github.com/yunusemrejr/memguard)** | Memory tracking, limiting, and protection library | C / C++ |
-| **[FinetuneYuno](https://github.com/yunusemrejr/FinetuneYuno)** | Offline CPU-oriented LLM fine-tuning experiments | Python |
-| **[GemmaClaim-270M](https://huggingface.co/yunusemrejr/GemmaClaim-270M)** | Small claim-analysis language model | Gemma / ML |
+| Project & Stack | Focus |
+|---|---|
+| **[computer-watch](https://github.com/yunusemrejr/computer-watch)** · `Pure C` | Linux-native system monitor with an early-2000s minimalist GUI (*Penguin Apps*) |
+| **[networkpanda](https://github.com/yunusemrejr/networkpanda)** · `Rust / C / C++` | Cyberpunk Linux network monitor and traffic classifier with built-in ML |
+| **[PocketHarness](https://github.com/yunusemrejr/pocketharness)** · `Pure C++` | Pocket-sized Linux-native agentic coding harness |
+| **[Franok](https://github.com/yunusemrejr/Franok)** · `Python / WASM` | English–Turkish language model trained from scratch, with WASM runtime & Ubuntu chat app |
+| **[MATSIMU](https://github.com/yunusemrejr/matsimu)** · `C++17` | High-performance molecular dynamics simulation engine |
+| **[MemGuard](https://github.com/yunusemrejr/memguard)** · `C / C++` | Memory tracking, limiting, and protection library |
+| **[FinetuneYuno](https://github.com/yunusemrejr/FinetuneYuno)** · `Python` | Offline CPU-oriented LLM fine-tuning experiments |
+| **[GemmaClaim-270M](https://huggingface.co/yunusemrejr/GemmaClaim-270M)** · `Gemma / ML` | Small claim-analysis language model |
 
 <details>
 <summary><strong>Games, hardware &amp; low-level experiments</strong></summary>
@@ -55,9 +53,7 @@
 
 </details>
 
-<br/>
-<img src="assets/neon-divider.svg" alt="" width="100%"/>
-<br/>
+---
 
 ## Industrial OT & Plant-Floor Suite
 
@@ -80,9 +76,7 @@
 | **[tagtwins](https://github.com/yunusemrejr/tagtwins)** | Which tags read the same sensor under two names? |
 | **[clockmend](https://github.com/yunusemrejr/clockmend)** | How far apart are the clocks of two recordings? |
 
-<br/>
-<img src="assets/neon-divider.svg" alt="" width="100%"/>
-<br/>
+---
 
 ## Recent Repositories
 
@@ -122,9 +116,7 @@
 | [awesome-structured-text](https://github.com/yunusemrejr/awesome-structured-text) | A curated list of awesome structured text (IEC 61131-3) resources. | N/A | 0 | 2026-12-02 |
 <!-- RECENT_CREATED_END -->
 
-<br/>
-<img src="assets/neon-divider.svg" alt="" width="100%"/>
-<br/>
+---
 
 ## GitHub Telemetry & Activity
 
