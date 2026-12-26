@@ -67,13 +67,13 @@ If a machine stops at 3 a.m., I want to know **which signal changed first**. [tr
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
 | [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-26 |
+| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-26 |
+| [AskMe](https://github.com/yunusemrejr/AskMe) | Compact, zero-dependency Rust multimodal local search desktop app with custom edge neural networks. | Rust | 0 | 2026-12-26 |
+| [emailautomation-local](https://github.com/yunusemrejr/emailautomation-local) | ASP Otomasyon internal email automation, Odoo & ASP BI reporting scheduler (emailautomation.local) | N/A | 0 | 2026-12-26 |
 | [CTapJ](https://github.com/yunusemrejr/CTapJ) | Zero-dependency native Linux app maker in 9,021 lines of pure C17 (~1 MB binary) — generate Web, Desktop, Multi-platform, TUI & CLI apps in 9 languages with a live WYSIWYG desig... | C | 0 | 2026-12-26 |
-| [AskMe](https://github.com/yunusemrejr/AskMe) | Compact, zero-dependency Rust multimodal local search desktop app with custom edge neural networks. | Rust | 0 | 2026-12-25 |
 | [computer-watch](https://github.com/yunusemrejr/computer-watch) | Linux-native pure C system monitor with an early-2000s minimalist GUI (Penguin Apps collection) | C | 0 | 2026-12-25 |
 | [onehour](https://github.com/yunusemrejr/onehour) | One Hour is a linux-native low-resource consuming Zero Hour-inspired strategy game. | C++ | 0 | 2026-12-25 |
 | [networkpanda](https://github.com/yunusemrejr/networkpanda) | Cyberpunk Linux network monitor and traffic classifier with built-in ML. Rust + C + C++. | Rust | 0 | 2026-12-25 |
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-21 |
-| [FreakyChat](https://github.com/yunusemrejr/FreakyChat) | Minimalist, colorful, animated Linux TUI chat app with a custom C++20 SIMD + Rust engine for Ryzen CPU edge models (Basil-1B diffusion & Nanbeige4.3-3B looped) | Rust | 0 | 2026-12-15 |
 <!-- RECENT_UPDATED_END -->
 
 <br/>
@@ -83,6 +83,7 @@ If a machine stops at 3 a.m., I want to know **which signal changed first**. [tr
 
 | 📁 Repo | Description | Language | ⭐ | Created |
 |---------|-------------|----------|----|---------|
+| [emailautomation-local](https://github.com/yunusemrejr/emailautomation-local) | ASP Otomasyon internal email automation, Odoo & ASP BI reporting scheduler (emailautomation.local) | N/A | 0 | 2026-12-26 |
 | [CTapJ](https://github.com/yunusemrejr/CTapJ) | Zero-dependency native Linux app maker in 9,021 lines of pure C17 (~1 MB binary) — generate Web, Desktop, Multi-platform, TUI & CLI apps in 9 languages with a live WYSIWYG desig... | C | 0 | 2026-12-26 |
 | [AskMe](https://github.com/yunusemrejr/AskMe) | Compact, zero-dependency Rust multimodal local search desktop app with custom edge neural networks. | Rust | 0 | 2026-12-25 |
 | [computer-watch](https://github.com/yunusemrejr/computer-watch) | Linux-native pure C system monitor with an early-2000s minimalist GUI (Penguin Apps collection) | C | 0 | 2026-12-25 |
@@ -90,7 +91,6 @@ If a machine stops at 3 a.m., I want to know **which signal changed first**. [tr
 | [FreakyChat](https://github.com/yunusemrejr/FreakyChat) | Minimalist, colorful, animated Linux TUI chat app with a custom C++20 SIMD + Rust engine for Ryzen CPU edge models (Basil-1B diffusion & Nanbeige4.3-3B looped) | Rust | 0 | 2026-12-10 |
 | [the-nerd-game](https://github.com/yunusemrejr/the-nerd-game) | A free, open-source 3D adventure where the math, physics and computer science are the island. Rust + WebAssembly + WebGL2, every sound, shape and font made in code. | Rust | 0 | 2026-12-06 |
 | [awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality) | A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimo... | N/A | 0 | 2026-12-02 |
-| [awesome-structured-text](https://github.com/yunusemrejr/awesome-structured-text) | A curated list of awesome structured text (IEC 61131-3) resources. | N/A | 0 | 2026-12-02 |
 <!-- RECENT_CREATED_END -->
 
 </details>
