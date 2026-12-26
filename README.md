@@ -12,6 +12,7 @@
 <a href="https://linkedin.com/in/yunus-emrevurgun-49ba9a177/"><img src="https://img.shields.io/badge/LinkedIn-625C6E?style=flat-square&labelColor=EAE7EE" alt="LinkedIn"/></a>
 <a href="mailto:yunus@yunusemrevurgun.com"><img src="https://img.shields.io/badge/Email-625C6E?style=flat-square&labelColor=EAE7EE" alt="Email"/></a>
 <a href="https://huggingface.co/yunusemrejr/GemmaClaim-270M"><img src="https://img.shields.io/badge/GemmaClaim--270M-625C6E?style=flat-square&labelColor=EAE7EE" alt="GemmaClaim-270M"/></a>
+<a href="https://github.com/yunusemrejr/CTapJ"><img src="https://img.shields.io/badge/CTapJ-625C6E?style=flat-square&labelColor=EAE7EE" alt="CTapJ"/></a>
 
 <br/><br/>
 
@@ -55,6 +56,18 @@ Ten free, MIT-licensed command-line tools for plant and machine data, one questi
 | **[clockmend](https://github.com/yunusemrejr/clockmend)** | How far apart are the clocks of two recordings? |
 
 Shared library: [plantbench](https://github.com/yunusemrejr/plantbench) (Rust, C and C++).
+
+---
+
+## Penguin Apps
+
+Compact, zero-bloat native Linux desktop applications written from scratch in pure C and Rust.
+
+| App | Description | Stack |
+|---|---|---|
+| **[CTapJ](https://github.com/yunusemrejr/CTapJ)** | Zero-dependency Linux app maker (~1 MB binary) — live WYSIWYG designer & code editor generating Web, Desktop, Multi-platform, TUI & CLI apps in 9 languages | Pure C17 / X11 |
+| **[AskMe](https://github.com/yunusemrejr/AskMe)** | Zero-dependency multimodal local semantic search desktop app with custom edge neural networks | Pure Rust / GTK 3 |
+| **[computer-watch](https://github.com/yunusemrejr/computer-watch)** | Linux-native system monitor with an early-2000s minimalist GUI | Pure C |
 
 ---
 
