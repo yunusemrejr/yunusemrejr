@@ -1,34 +1,14 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" alt="Yunus Emre Vurgun — Pixel-Art Cyber Penguin, Neon Logits & Systems Workbench" width="100%"/>
+<img src="assets/profile-hero.svg" alt="Yunus Emre Vurgun — Pixel-Art Cyber Penguin and 205-Repo Neon Logits" width="100%"/>
 
 <br/><br/>
 
 <p>
-  <a href="https://www.yunusemrevurgun.com"><img src="https://img.shields.io/badge/Website-yunusemrevurgun.com-00F0FF?style=for-the-badge&labelColor=090D18" alt="Website"/></a>
-  <a href="https://linkedin.com/in/yunus-emrevurgun-49ba9a177/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF2E93?style=for-the-badge&labelColor=090D18&logo=linkedin&logoColor=FF2E93" alt="LinkedIn"/></a>
-  <a href="mailto:yunus@yunusemrevurgun.com"><img src="https://img.shields.io/badge/Email-Contact-39FF88?style=for-the-badge&labelColor=090D18&logo=maildotru&logoColor=39FF88" alt="Email"/></a>
-  <a href="https://huggingface.co/yunusemrejr/GemmaClaim-270M"><img src="https://img.shields.io/badge/Hugging%20Face-GemmaClaim--270M-FFD026?style=for-the-badge&labelColor=090D18&logo=huggingface&logoColor=FFD026" alt="GemmaClaim-270M"/></a>
-  <a href="https://github.com/yunusemrejr/CTapJ"><img src="https://img.shields.io/badge/Featured-CTapJ%20(Pure%20C17)-A855F7?style=for-the-badge&labelColor=090D18&logo=c&logoColor=A855F7" alt="CTapJ"/></a>
-</p>
-
-<br/>
-
-<img src="assets/domains-console.svg" alt="Five active engineering domains: Agentic Software, AI/ML & Logits, Penguin Apps, Industrial OT, Low-Level & Sim" width="100%"/>
-
-<br/><br/>
-
-<p>
-  <img src="https://img.shields.io/badge/C17-00F0FF?style=flat-square&logo=c&logoColor=090D18" alt="C17"/>
-  <img src="https://img.shields.io/badge/C%2B%2B20-0088FF?style=flat-square&logo=cplusplus&logoColor=FFFFFF" alt="C++20"/>
-  <img src="https://img.shields.io/badge/Rust-FF2E93?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust"/>
-  <img src="https://img.shields.io/badge/Python-FFD026?style=flat-square&logo=python&logoColor=090D18" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F59E0B?style=flat-square&logo=javascript&logoColor=090D18" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-38BDF8?style=flat-square&logo=typescript&logoColor=090D18" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/WebAssembly-A855F7?style=flat-square&logo=webassembly&logoColor=FFFFFF" alt="WebAssembly"/>
-  <img src="https://img.shields.io/badge/Linux%20%2F%20X11-39FF88?style=flat-square&logo=linux&logoColor=090D18" alt="Linux"/>
-  <img src="https://img.shields.io/badge/IEC%2061131--3%20%2F%20OT-10B981?style=flat-square" alt="IEC 61131-3 / OT"/>
-  <img src="https://img.shields.io/badge/Edge%20ML%20%26%20Logits-EC4899?style=flat-square" alt="Edge ML"/>
+  <a href="https://www.yunusemrevurgun.com"><img src="https://img.shields.io/badge/Website-yunusemrevurgun.com-0E7490?style=for-the-badge&labelColor=090D18" alt="Website"/></a>
+  <a href="https://github.com/yunusemrejr/CTapJ"><img src="https://img.shields.io/badge/Featured-CTapJ%20(Pure%20C17)-B45309?style=for-the-badge&labelColor=090D18&logo=c&logoColor=FFD026" alt="CTapJ"/></a>
+  <a href="https://huggingface.co/yunusemrejr/GemmaClaim-270M"><img src="https://img.shields.io/badge/Hugging%20Face-GemmaClaim--270M-BE185D?style=for-the-badge&labelColor=090D18&logo=huggingface&logoColor=FF2E93" alt="GemmaClaim-270M"/></a>
+  <a href="./MORE.md"><img src="https://img.shields.io/badge/Archive-All%20Projects-6D28D9?style=for-the-badge&labelColor=090D18" alt="All Projects"/></a>
 </p>
 
 </div>
@@ -37,33 +17,35 @@
 <img src="assets/neon-divider.svg" alt="" width="100%"/>
 <br/>
 
-## Flagship Builds & Penguin Apps
+## Flagship Builds
+
+Click any card to open the repository.
 
 <div align="center">
-  <img src="assets/penguin-showcase.svg" alt="Flagship builds: CTapJ, AskMe, YunusPi, FreakyChat" width="100%"/>
+  <a href="https://github.com/yunusemrejr/CTapJ"><img src="assets/card-ctapj.svg" alt="CTapJ — Pure C17 Linux App Maker (~1 MB, 0 deps)" width="49%"/></a>
+  <a href="https://github.com/yunusemrejr/AskMe"><img src="assets/card-askme.svg" alt="AskMe — Pure Rust Multimodal Local Search (830 KB, 0 crates)" width="49%"/></a>
+  <br/>
+  <a href="https://github.com/yunusemrejr/yunuspi"><img src="assets/card-yunuspi.svg" alt="YunusPi — Independent Agentic Coding Harness (JS, WASM, C++)" width="49%"/></a>
+  <a href="https://github.com/yunusemrejr/FreakyChat"><img src="assets/card-freakychat.svg" alt="FreakyChat — C++20 SIMD + Rust Animated Linux TUI for Edge LLMs" width="49%"/></a>
 </div>
 
 <br/>
 
-Compact, zero-bloat native Linux desktop applications and local-first engines built from scratch in pure C, C++, and Rust.
+### More Selected Systems, AI/ML & Linux Builds
 
-| Project | What It Does | Stack |
+| Project | Focus | Stack |
 |---|---|---|
-| **[CTapJ](https://github.com/yunusemrejr/CTapJ)** | Zero-dependency Linux app maker (`~1 MB` binary) — live WYSIWYG designer & code editor generating Web, Desktop, Multi-platform, TUI & CLI apps in 9 languages | Pure C17 / X11 |
-| **[AskMe](https://github.com/yunusemrejr/AskMe)** | Zero-dependency multimodal local semantic search desktop app with custom pure-Rust edge neural networks (`830 KB` binary) | Pure Rust / GTK 3 |
 | **[computer-watch](https://github.com/yunusemrejr/computer-watch)** | Linux-native system monitor with an early-2000s minimalist GUI (*Penguin Apps*) | Pure C |
 | **[networkpanda](https://github.com/yunusemrejr/networkpanda)** | Cyberpunk Linux network monitor and traffic classifier with built-in ML | Rust / C / C++ |
-| **[YunusPi](https://github.com/yunusemrejr/yunuspi)** | Independent agentic coding harness with desktop workspace, CLI, project memory, tools, and subagent coordination | JS / WASM / C++ |
 | **[PocketHarness](https://github.com/yunusemrejr/pocketharness)** | Pocket-sized Linux-native agentic coding harness | Pure C++ |
-| **[FreakyChat](https://github.com/yunusemrejr/FreakyChat)** | Colorful, animated Linux TUI chat app with a custom C++20 SIMD + Rust engine for Ryzen CPU edge models | C++20 / Rust |
-| **[Franok](https://github.com/yunusemrejr/Franok)** | English–Turkish language model trained from scratch, with a WebAssembly runtime and Ubuntu chat app | Python / WASM |
+| **[Franok](https://github.com/yunusemrejr/Franok)** | English–Turkish language model trained from scratch, with WASM runtime & Ubuntu chat app | Python / WASM |
 | **[MATSIMU](https://github.com/yunusemrejr/matsimu)** | High-performance molecular dynamics simulation engine | C++17 |
 | **[MemGuard](https://github.com/yunusemrejr/memguard)** | Memory tracking, limiting, and protection library | C / C++ |
 | **[FinetuneYuno](https://github.com/yunusemrejr/FinetuneYuno)** | Offline CPU-oriented LLM fine-tuning experiments | Python |
 | **[GemmaClaim-270M](https://huggingface.co/yunusemrejr/GemmaClaim-270M)** | Small claim-analysis language model | Gemma / ML |
 
 <details>
-<summary><strong>More experiments, games &amp; hardware builds</strong></summary>
+<summary><strong>Games, hardware &amp; low-level experiments</strong></summary>
 
 <br/>
 
@@ -84,12 +66,12 @@ Compact, zero-bloat native Linux desktop applications and local-first engines bu
 ## Industrial OT & Plant-Floor Suite
 
 <div align="center">
-  <img src="assets/plant-telemetry.svg" alt="Industrial OT & Plant-Floor Telemetry Suite — 10 MIT-licensed CLIs built on plantbench" width="100%"/>
+  <img src="assets/plant-telemetry.svg" alt="Industrial OT & Plant-Floor Tools — 10 MIT-licensed CLIs built on plantbench" width="100%"/>
 </div>
 
 <br/>
 
-Ten free, MIT-licensed command-line tools for plant and machine data, one question each. Each reads a file you already have and writes one self-contained HTML report. Windows, Linux, and macOS. Built on shared library **[plantbench](https://github.com/yunusemrejr/plantbench)** (Rust, C, and C++).
+Ten free, MIT-licensed command-line tools for plant and machine data, one question each. Each reads a file you already have and writes one self-contained HTML report (Windows, Linux, macOS). Shared library: **[plantbench](https://github.com/yunusemrejr/plantbench)** (Rust, C, and C++).
 
 | Tool | Question it answers |
 |---|---|
@@ -166,13 +148,6 @@ Ten free, MIT-licensed command-line tools for plant and machine data, one questi
 <img src="assets/footer-wave.svg" alt="Built from scratch · Zero Bloat · Open Source — yunusemrevurgun.com" width="100%"/>
 
 <br/><br/>
-
-[Website](https://www.yunusemrevurgun.com) ·
-[LinkedIn](https://linkedin.com/in/yunus-emrevurgun-49ba9a177/) ·
-[Hugging Face](https://huggingface.co/yunusemrejr) ·
-[More projects](./MORE.md)
-
-<br/>
 
 <sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-26<!-- PROFILE_UPDATED_END --></sub>
 

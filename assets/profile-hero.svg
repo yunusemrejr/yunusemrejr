@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="ph-title ph-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-labelledby="ph-title ph-desc">
   <title id="ph-title">Yunus Emre Vurgun — Systems, AI/ML, Industrial OT &amp; Low-Level Engineering</title>
-  <desc id="ph-desc">Animated pixel-art cyber penguin, neon logits probability spectrum, and oscilloscope banner for Yunus Emre Vurgun.</desc>
+  <desc id="ph-desc">Animated pixel-art cyber penguin and real 205-repo Neon Logits language spectrum for Yunus Emre Vurgun.</desc>
   <defs>
     <linearGradient id="ph-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#070A12"/>
-      <stop offset="50%" stop-color="#0C1120"/>
-      <stop offset="100%" stop-color="#110D22"/>
+      <stop offset="52%" stop-color="#0C1120"/>
+      <stop offset="100%" stop-color="#130D24"/>
     </linearGradient>
     <linearGradient id="ph-rail" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#00F0FF"/>
@@ -15,49 +15,46 @@
     </linearGradient>
     <linearGradient id="ph-name-grad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#00F0FF"/>
+      <stop offset="58%" stop-color="#00F0FF"/>
       <stop offset="100%" stop-color="#FF2E93"/>
     </linearGradient>
-    <radialGradient id="ph-glow-cyan" cx="18%" cy="48%" r="36%">
+    <radialGradient id="ph-glow-cyan" cx="16%" cy="50%" r="36%">
       <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#070A12" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="ph-glow-pink" cx="84%" cy="46%" r="38%">
+    <radialGradient id="ph-glow-pink" cx="84%" cy="48%" r="38%">
       <stop offset="0%" stop-color="#FF2E93" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#070A12" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="lg-c" x1="0" y1="1" x2="0" y2="0">
+    <linearGradient id="lg-1" x1="0" y1="1" x2="0" y2="0">
       <stop offset="0%" stop-color="#0077FF"/>
       <stop offset="100%" stop-color="#00F0FF"/>
     </linearGradient>
-    <linearGradient id="lg-m" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0%" stop-color="#A855F7"/>
-      <stop offset="100%" stop-color="#FF2E93"/>
-    </linearGradient>
-    <linearGradient id="lg-g" x1="0" y1="1" x2="0" y2="0">
+    <linearGradient id="lg-2" x1="0" y1="1" x2="0" y2="0">
       <stop offset="0%" stop-color="#F59E0B"/>
       <stop offset="100%" stop-color="#FFD026"/>
     </linearGradient>
-    <linearGradient id="lg-l" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0%" stop-color="#059669"/>
-      <stop offset="100%" stop-color="#39FF88"/>
+    <linearGradient id="lg-3" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#FF2E93"/>
     </linearGradient>
-    <linearGradient id="lg-v" x1="0" y1="1" x2="0" y2="0">
+    <linearGradient id="lg-4" x1="0" y1="1" x2="0" y2="0">
       <stop offset="0%" stop-color="#6366F1"/>
       <stop offset="100%" stop-color="#C084FC"/>
     </linearGradient>
-    <linearGradient id="lg-r" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0%" stop-color="#EC4899"/>
-      <stop offset="100%" stop-color="#FB7185"/>
+    <linearGradient id="lg-5" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#FB923C"/>
     </linearGradient>
-    <pattern id="ph-scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="2" fill="#000000" fill-opacity="0.18"/>
-    </pattern>
+    <linearGradient id="lg-6" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#39FF88"/>
+    </linearGradient>
     <pattern id="ph-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.5"/>
     </pattern>
     <clipPath id="ph-clip">
-      <rect x="2" y="2" width="1196" height="356" rx="18"/>
+      <rect x="2" y="2" width="956" height="336" rx="18"/>
     </clipPath>
     <style>
       .sans { font-family: 'Fira Sans', 'Segoe UI', system-ui, sans-serif; }
@@ -67,47 +64,32 @@
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(-5px); }
       }
-      @keyframes visorSweep {
-        0%, 100% { opacity: 0.75; }
+      @keyframes visorGlow {
+        0%, 100% { opacity: 0.8; }
         50% { opacity: 1; }
       }
-      @keyframes cursorBlink {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
-      }
       @keyframes sparkFloat {
-        0%, 100% { transform: translateY(0px); opacity: 0.9; }
-        50% { transform: translateY(-8px); opacity: 0.35; }
+        0%, 100% { transform: translateY(0px); opacity: 0.95; }
+        50% { transform: translateY(-7px); opacity: 0.35; }
       }
-      @keyframes logit1 { 0%,100% { transform: scaleY(0.92); } 45% { transform: scaleY(0.55); } 75% { transform: scaleY(1.0); } }
-      @keyframes logit2 { 0%,100% { transform: scaleY(0.76); } 35% { transform: scaleY(1.0); } 70% { transform: scaleY(0.62); } }
-      @keyframes logit3 { 0%,100% { transform: scaleY(0.84); } 50% { transform: scaleY(0.48); } 82% { transform: scaleY(0.95); } }
-      @keyframes logit4 { 0%,100% { transform: scaleY(0.65); } 40% { transform: scaleY(0.98); } 80% { transform: scaleY(0.52); } }
-      @keyframes logit5 { 0%,100% { transform: scaleY(0.72); } 55% { transform: scaleY(0.96); } 85% { transform: scaleY(0.45); } }
-      @keyframes logit6 { 0%,100% { transform: scaleY(0.58); } 30% { transform: scaleY(0.90); } 65% { transform: scaleY(0.40); } }
-      @keyframes waveDash {
-        from { stroke-dashoffset: 120; }
-        to { stroke-dashoffset: 0; }
+      @keyframes barBreathe {
+        0%, 100% { transform: scaleY(1.0); }
+        50% { transform: scaleY(0.88); }
       }
-
-      .peng-anim { animation: pengBob 2.8s steps(2, end) infinite; }
-      .visor-anim { animation: visorSweep 2.0s ease-in-out infinite; }
-      .cur-anim { animation: cursorBlink 1.0s steps(1, end) infinite; }
+      .peng-anim { animation: pengBob 2.6s steps(2, end) infinite; }
+      .visor-anim { animation: visorGlow 2.0s ease-in-out infinite; }
       .sp1 { animation: sparkFloat 2.4s steps(3, end) infinite; }
-      .sp2 { animation: sparkFloat 3.1s steps(3, end) 0.7s infinite; }
-      .sp3 { animation: sparkFloat 2.7s steps(3, end) 1.3s infinite; }
-
+      .sp2 { animation: sparkFloat 3.0s steps(3, end) 0.8s infinite; }
       .lb { transform-box: fill-box; transform-origin: bottom; }
-      .lb1 { animation: logit1 3.2s ease-in-out infinite; }
-      .lb2 { animation: logit2 2.8s ease-in-out infinite; }
-      .lb3 { animation: logit3 3.5s ease-in-out infinite; }
-      .lb4 { animation: logit4 2.6s ease-in-out infinite; }
-      .lb5 { animation: logit5 3.1s ease-in-out infinite; }
-      .lb6 { animation: logit6 2.9s ease-in-out infinite; }
-      .wave-line { stroke-dasharray: 10 6; animation: waveDash 2.2s linear infinite; }
+      .lb1 { animation: barBreathe 2.8s ease-in-out 0.0s infinite; }
+      .lb2 { animation: barBreathe 2.8s ease-in-out 0.3s infinite; }
+      .lb3 { animation: barBreathe 2.8s ease-in-out 0.6s infinite; }
+      .lb4 { animation: barBreathe 2.8s ease-in-out 0.9s infinite; }
+      .lb5 { animation: barBreathe 2.8s ease-in-out 1.2s infinite; }
+      .lb6 { animation: barBreathe 2.8s ease-in-out 1.5s infinite; }
 
       @media (prefers-reduced-motion: reduce) {
-        .peng-anim, .visor-anim, .cur-anim, .sp1, .sp2, .sp3, .lb1, .lb2, .lb3, .lb4, .lb5, .lb6, .wave-line {
+        .peng-anim, .visor-anim, .sp1, .sp2, .lb1, .lb2, .lb3, .lb4, .lb5, .lb6 {
           animation: none !important;
         }
       }
@@ -115,59 +97,54 @@
   </defs>
 
   <g clip-path="url(#ph-clip)">
-    <rect x="0" y="0" width="1200" height="360" fill="url(#ph-bg)"/>
-    <rect x="0" y="0" width="1200" height="360" fill="url(#ph-grid)"/>
-    <rect x="0" y="0" width="1200" height="360" fill="url(#ph-glow-cyan)"/>
-    <rect x="0" y="0" width="1200" height="360" fill="url(#ph-glow-pink)"/>
-    <rect x="0" y="0" width="1200" height="360" fill="url(#ph-scan)"/>
-    <rect x="0" y="0" width="1200" height="5" fill="url(#ph-rail)"/>
-    <rect x="0" y="355" width="1200" height="5" fill="url(#ph-rail)" fill-opacity="0.5"/>
+    <rect x="0" y="0" width="960" height="340" fill="url(#ph-bg)"/>
+    <rect x="0" y="0" width="960" height="340" fill="url(#ph-grid)"/>
+    <rect x="0" y="0" width="960" height="340" fill="url(#ph-glow-cyan)"/>
+    <rect x="0" y="0" width="960" height="340" fill="url(#ph-glow-pink)"/>
+    <rect x="0" y="0" width="960" height="5" fill="url(#ph-rail)"/>
+    <rect x="0" y="335" width="960" height="5" fill="url(#ph-rail)" fill-opacity="0.5"/>
   </g>
-  <rect x="2" y="2" width="1196" height="356" rx="18" fill="none" stroke="#24324D" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="336" rx="18" fill="none" stroke="#263654" stroke-width="1.5"/>
 
-  <!-- Corner cyberpunk pixel brackets -->
+  <!-- Corner pixel brackets -->
   <g shape-rendering="crispEdges">
-    <rect x="16" y="16" width="24" height="3" fill="#00F0FF"/>
-    <rect x="16" y="16" width="3" height="24" fill="#00F0FF"/>
-    <rect x="1160" y="16" width="24" height="3" fill="#FF2E93"/>
-    <rect x="1181" y="16" width="3" height="24" fill="#FF2E93"/>
-    <rect x="16" y="341" width="24" height="3" fill="#FFD026"/>
-    <rect x="16" y="320" width="3" height="24" fill="#FFD026"/>
-    <rect x="1160" y="341" width="24" height="3" fill="#39FF88"/>
-    <rect x="1181" y="320" width="3" height="24" fill="#39FF88"/>
+    <rect x="16" y="16" width="22" height="3" fill="#00F0FF"/>
+    <rect x="16" y="16" width="3" height="22" fill="#00F0FF"/>
+    <rect x="922" y="16" width="22" height="3" fill="#FF2E93"/>
+    <rect x="941" y="16" width="3" height="22" fill="#FF2E93"/>
+    <rect x="16" y="321" width="22" height="3" fill="#FFD026"/>
+    <rect x="16" y="302" width="3" height="22" fill="#FFD026"/>
+    <rect x="922" y="321" width="22" height="3" fill="#39FF88"/>
+    <rect x="941" y="302" width="3" height="22" fill="#39FF88"/>
   </g>
 
-  <!-- LEFT: PIXEL-ART CYBER PENGUIN + FLOATING PIXEL SPARKS -->
-  <g transform="translate(46, 58)" shape-rendering="crispEdges">
-    <!-- Pedestal glow platform -->
-    <rect x="12" y="216" width="144" height="10" fill="#132238"/>
-    <rect x="20" y="212" width="128" height="4" fill="#00F0FF"/>
-    <rect x="36" y="226" width="96" height="4" fill="#FF2E93" fill-opacity="0.7"/>
+  <!-- LEFT: PIXEL-ART PENGUIN (Penguin Apps mascot, clean & unmistakable) -->
+  <g transform="translate(34, 52)" shape-rendering="crispEdges">
+    <!-- Pedestal -->
+    <rect x="12" y="206" width="136" height="10" fill="#132238"/>
+    <rect x="20" y="202" width="120" height="4" fill="#00F0FF"/>
+    <rect x="36" y="216" width="88" height="4" fill="#FF2E93" fill-opacity="0.75"/>
 
     <!-- Floating pixel sparks -->
     <g class="sp1">
-      <rect x="10" y="24" width="8" height="8" fill="#00F0FF"/>
-      <rect x="18" y="16" width="4" height="4" fill="#FFD026"/>
+      <rect x="8" y="18" width="8" height="8" fill="#00F0FF"/>
+      <rect x="16" y="10" width="5" height="5" fill="#FFD026"/>
     </g>
     <g class="sp2">
-      <rect x="148" y="32" width="8" height="8" fill="#FF2E93"/>
-      <rect x="156" y="22" width="4" height="4" fill="#39FF88"/>
-    </g>
-    <g class="sp3">
-      <rect x="136" y="138" width="6" height="6" fill="#FFD026"/>
-      <rect x="8" y="148" width="6" height="6" fill="#A855F7"/>
+      <rect x="142" y="24" width="8" height="8" fill="#FF2E93"/>
+      <rect x="150" y="14" width="5" height="5" fill="#39FF88"/>
     </g>
 
-    <!-- Pixel-Art Cyber Penguin (16x18 grid @ 9px per pixel = 144x162) -->
-    <g transform="translate(12, 34)">
+    <!-- Pixel-Art Penguin (no robot antenna) -->
+    <g transform="translate(8, 30)">
       <g class="peng-anim">
-        <!-- Head outline & crown -->
+        <!-- Crown & Head -->
         <rect x="45" y="0" width="54" height="9" fill="#1E293B"/>
         <rect x="36" y="9" width="72" height="9" fill="#1E293B"/>
         <rect x="27" y="18" width="90" height="36" fill="#1E293B"/>
-        <!-- Neon antenna -->
-        <rect x="68" y="-14" width="6" height="14" fill="#00F0FF"/>
-        <rect x="65" y="-22" width="12" height="8" fill="#FF2E93"/>
+        <!-- Tuft feather -->
+        <rect x="64" y="-9" width="16" height="9" fill="#334155"/>
+        <rect x="72" y="-14" width="8" height="6" fill="#00F0FF"/>
 
         <!-- Neon Visor Goggles -->
         <rect x="30" y="24" width="84" height="22" fill="#09131F"/>
@@ -178,32 +155,32 @@
           <rect x="82" y="30" width="10" height="4" fill="#FFFFFF"/>
         </g>
 
-        <!-- Pixel Beak (Gold) -->
+        <!-- Golden Beak -->
         <rect x="54" y="48" width="36" height="9" fill="#FFD026"/>
         <rect x="63" y="57" width="18" height="9" fill="#F59E0B"/>
 
-        <!-- Torso & Belly -->
+        <!-- Body & White Belly -->
         <rect x="27" y="54" width="90" height="90" fill="#1E293B"/>
         <rect x="45" y="66" width="54" height="72" fill="#E2E8F0"/>
         <rect x="54" y="75" width="36" height="54" fill="#FFFFFF"/>
 
-        <!-- Neon Chest Core (mini logit bars on penguin's hoodie!) -->
+        <!-- Mini Neon Logits on Belly -->
         <rect x="56" y="96" width="6" height="18" fill="#00F0FF"/>
         <rect x="66" y="88" width="6" height="26" fill="#FF2E93"/>
         <rect x="76" y="92" width="6" height="22" fill="#39FF88"/>
 
-        <!-- Wings (left & right with neon trim) -->
+        <!-- Flippers -->
         <rect x="9" y="66" width="18" height="54" fill="#1E293B"/>
         <rect x="9" y="75" width="6" height="36" fill="#00F0FF"/>
         <rect x="117" y="66" width="18" height="54" fill="#1E293B"/>
         <rect x="129" y="75" width="6" height="36" fill="#FF2E93"/>
 
-        <!-- Scarf (Neon Magenta + Gold) -->
+        <!-- Scarf -->
         <rect x="33" y="60" width="78" height="9" fill="#FF2E93"/>
         <rect x="87" y="69" width="14" height="22" fill="#FF2E93"/>
         <rect x="87" y="85" width="14" height="6" fill="#FFD026"/>
 
-        <!-- Feet (Gold) -->
+        <!-- Golden Feet -->
         <rect x="36" y="144" width="27" height="12" fill="#FFD026"/>
         <rect x="81" y="144" width="27" height="12" fill="#FFD026"/>
         <rect x="30" y="150" width="12" height="6" fill="#F59E0B"/>
@@ -212,93 +189,67 @@
     </g>
   </g>
 
-  <!-- CENTER: IDENTITY + TERMINAL BIO -->
-  <g transform="translate(242, 54)">
-    <!-- Status tag -->
-    <rect x="0" y="0" width="292" height="26" rx="5" fill="#111C33" stroke="#00F0FF" stroke-opacity="0.55"/>
-    <text x="12" y="17" class="code" font-size="11.5" font-weight="700" fill="#00F0FF">SYS://ISTANBUL · YUNUSEMREJR</text>
+  <!-- CENTER: BOLD IDENTITY (LARGE MOBILE-LEGIBLE TYPE) -->
+  <g transform="translate(216, 62)">
+    <text x="0" y="54" class="sans" font-size="44" font-weight="800" letter-spacing="-1" fill="url(#ph-name-grad)">Yunus Emre Vurgun</text>
 
-    <!-- Main Name -->
-    <text x="0" y="84" class="sans" font-size="50" font-weight="800" letter-spacing="-1.2" fill="url(#ph-name-grad)">Yunus Emre Vurgun</text>
-
-    <!-- Multi-color Discipline Line -->
-    <text x="2" y="114" class="sans" font-size="17" font-weight="700">
+    <text x="2" y="92" class="sans" font-size="18.5" font-weight="700">
       <tspan fill="#00F0FF">Systems</tspan>
-      <tspan fill="#475569">  ·  </tspan>
-      <tspan fill="#FF2E93">Applied AI/ML</tspan>
-      <tspan fill="#475569">  ·  </tspan>
+      <tspan fill="#475569"> · </tspan>
+      <tspan fill="#FF2E93">AI / ML</tspan>
+      <tspan fill="#475569"> · </tspan>
       <tspan fill="#39FF88">Industrial OT</tspan>
-      <tspan fill="#475569">  ·  </tspan>
-      <tspan fill="#FFD026">Low-Level &amp; Linux</tspan>
+      <tspan fill="#475569"> · </tspan>
+      <tspan fill="#FFD026">Linux</tspan>
     </text>
 
-    <!-- Retro Neon CRT Bio Box -->
-    <rect x="0" y="134" width="516" height="114" rx="10" fill="#090E1A" stroke="#263554" stroke-width="1.4"/>
-    <rect x="0" y="134" width="516" height="24" rx="10" fill="#121A2E"/>
-    <rect x="0" y="148" width="516" height="10" fill="#121A2E"/>
-    <rect x="12" y="142" width="8" height="8" fill="#FF2E93" shape-rendering="crispEdges"/>
-    <rect x="26" y="142" width="8" height="8" fill="#FFD026" shape-rendering="crispEdges"/>
-    <rect x="40" y="142" width="8" height="8" fill="#39FF88" shape-rendering="crispEdges"/>
-    <text x="60" y="150" class="code" font-size="10.5" fill="#94A3B8">tty0 — whoami.sh</text>
+    <text x="2" y="142" class="sans" font-size="16" fill="#E2E8F0">Machine listens to data, data listens to machine,</text>
+    <text x="2" y="166" class="sans" font-size="16" font-weight="700" fill="#00F0FF">I just observe their little game.</text>
 
-    <text x="14" y="182" class="code" font-size="12" fill="#39FF88">$ whoami</text>
-    <text x="14" y="203" class="code" font-size="12" fill="#E2E8F0">Machine listens to data, data listens to machine,</text>
-    <text x="14" y="222" class="code" font-size="12" fill="#00F0FF">I just observe their little game.</text>
-    <rect class="cur-anim" x="256" y="211" width="8" height="13" fill="#FF2E93" shape-rendering="crispEdges"/>
-    <text x="14" y="240" class="code" font-size="11" fill="#94A3B8">dataflow · failure modes · zero-bloat · from-scratch builds</text>
+    <text x="2" y="210" class="sans" font-size="14.5" fill="#94A3B8">Zero-bloat C, C++ &amp; Rust tools · Edge models · Plant-floor CLIs</text>
+    <text x="2" y="234" class="code" font-size="13.5" fill="#39FF88">github.com/yunusemrejr · 205 public repos</text>
   </g>
 
-  <!-- RIGHT: ANIMATED NEON LOGITS PANEL -->
-  <g transform="translate(792, 42)">
-    <rect x="0" y="0" width="366" height="276" rx="12" fill="#090D18" stroke="#FF2E93" stroke-opacity="0.55" stroke-width="1.5"/>
-    <!-- Header -->
-    <rect x="0" y="0" width="366" height="32" rx="12" fill="#14142B"/>
-    <rect x="0" y="20" width="366" height="12" fill="#14142B"/>
-    <line x1="0" y1="32" x2="366" y2="32" stroke="#2D224A"/>
-    <text x="14" y="21" class="code" font-size="11.5" font-weight="700" fill="#FF2E93">NEON LOGITS</text>
-    <text x="110" y="21" class="code" font-size="11" fill="#94A3B8">// softmax(z / T)</text>
-    <text x="352" y="21" text-anchor="end" class="code" font-size="10.5" font-weight="700" fill="#00F0FF">T=0.7</text>
+  <!-- RIGHT: REAL 205-REPO NEON LOGITS CHART -->
+  <g transform="translate(612, 34)">
+    <rect x="0" y="0" width="314" height="272" rx="14" fill="#090D18" stroke="#FF2E93" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="18" y="30" class="sans" font-size="15" font-weight="800" fill="#FF2E93">NEON LOGITS</text>
+    <text x="296" y="30" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#94A3B8">205 public repos</text>
+    <line x1="16" y1="42" x2="298" y2="42" stroke="#1E293B"/>
 
-    <!-- Grid lines for logits chart -->
-    <line x1="18" y1="68" x2="348" y2="68" stroke="#1E293B" stroke-dasharray="3 3"/>
-    <line x1="18" y1="106" x2="348" y2="106" stroke="#1E293B" stroke-dasharray="3 3"/>
-    <line x1="18" y1="144" x2="348" y2="144" stroke="#1E293B" stroke-dasharray="3 3"/>
-    <line x1="18" y1="182" x2="348" y2="182" stroke="#334155" stroke-width="1.2"/>
+    <!-- Baseline -->
+    <line x1="16" y1="224" x2="298" y2="224" stroke="#334155" stroke-width="1.5"/>
 
-    <!-- 6 Animated Neon Logit Bars -->
+    <!-- 6 Real Language Bars scaled proportionally to max=32 (152px max height) -->
+    <!-- Java: 32 -> 152px (y=72) -->
     <g shape-rendering="crispEdges">
-      <!-- Bar 1: C / C++ -->
-      <rect class="lb lb1" x="28" y="54" width="36" height="128" fill="url(#lg-c)"/>
-      <rect x="28" y="182" width="36" height="3" fill="#00F0FF"/>
-      <!-- Bar 2: AI / ML -->
-      <rect class="lb lb2" x="82" y="62" width="36" height="120" fill="url(#lg-m)"/>
-      <rect x="82" y="182" width="36" height="3" fill="#FF2E93"/>
-      <!-- Bar 3: Linux -->
-      <rect class="lb lb3" x="136" y="58" width="36" height="124" fill="url(#lg-g)"/>
-      <rect x="136" y="182" width="36" height="3" fill="#FFD026"/>
-      <!-- Bar 4: OT/PLC -->
-      <rect class="lb lb4" x="190" y="70" width="36" height="112" fill="url(#lg-l)"/>
-      <rect x="190" y="182" width="36" height="3" fill="#39FF88"/>
-      <!-- Bar 5: Rust -->
-      <rect class="lb lb5" x="244" y="66" width="36" height="116" fill="url(#lg-v)"/>
-      <rect x="244" y="182" width="36" height="3" fill="#C084FC"/>
-      <!-- Bar 6: Agents -->
-      <rect class="lb lb6" x="298" y="76" width="36" height="106" fill="url(#lg-r)"/>
-      <rect x="298" y="182" width="36" height="3" fill="#FB7185"/>
+      <rect class="lb lb1" x="22" y="72" width="34" height="152" fill="url(#lg-1)"/>
+      <!-- JS: 27 -> 128px (y=96) -->
+      <rect class="lb lb2" x="68" y="96" width="34" height="128" fill="url(#lg-2)"/>
+      <!-- HTML: 24 -> 114px (y=110) -->
+      <rect class="lb lb3" x="114" y="110" width="34" height="114" fill="url(#lg-3)"/>
+      <!-- C++: 17 -> 81px (y=143) -->
+      <rect class="lb lb4" x="160" y="143" width="34" height="81" fill="url(#lg-4)"/>
+      <!-- Rust: 17 -> 81px (y=143) -->
+      <rect class="lb lb5" x="206" y="143" width="34" height="81" fill="url(#lg-5)"/>
+      <!-- Python: 16 -> 76px (y=148) -->
+      <rect class="lb lb6" x="252" y="148" width="34" height="76" fill="url(#lg-6)"/>
     </g>
 
-    <!-- Token Labels -->
-    <text x="46" y="200" text-anchor="middle" class="code" font-size="10" font-weight="700" fill="#00F0FF">C/C++</text>
-    <text x="100" y="200" text-anchor="middle" class="code" font-size="10" font-weight="700" fill="#FF2E93">AI/ML</text>
-    <text x="154" y="200" text-anchor="middle" class="code" font-size="10" font-weight="700" fill="#FFD026">LINUX</text>
-    <text x="208" y="200" text-anchor="middle" class="code" font-size="10" font-weight="700" fill="#39FF88">OT/PLC</text>
-    <text x="262" y="200" text-anchor="middle" class="code" font-size="10" font-weight="700" fill="#C084FC">RUST</text>
-    <text x="316" y="200" text-anchor="middle" class="code" font-size="10" font-weight="700" fill="#FB7185">AGENT</text>
+    <!-- Real counts above bars -->
+    <text x="39" y="64" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#00F0FF">32</text>
+    <text x="85" y="88" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#FFD026">27</text>
+    <text x="131" y="102" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#FF2E93">24</text>
+    <text x="177" y="135" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#C084FC">17</text>
+    <text x="223" y="135" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#FB923C">17</text>
+    <text x="269" y="140" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#39FF88">16</text>
 
-    <!-- Live Oscilloscope Trace Strip -->
-    <rect x="14" y="214" width="338" height="48" rx="7" fill="#060911" stroke="#1E293B"/>
-    <path class="wave-line" d="M 22 245 L 48 245 L 58 234 L 68 256 L 78 245 L 112 245 L 122 235 L 132 255 L 142 245 L 178 245 L 188 233 L 198 257 L 208 245 L 244 245 L 254 236 L 264 254 L 274 245 L 310 245 L 320 234 L 330 255 L 344 245" fill="none" stroke="#39FF88" stroke-width="2" stroke-linejoin="round"/>
-    <text x="22" y="226" class="code" font-size="9" fill="#64748B">CH1: TELEMETRY</text>
-    <text x="344" y="226" text-anchor="end" class="code" font-size="9" fill="#39FF88">LOCKED</text>
+    <!-- Language labels -->
+    <text x="39" y="246" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#E2E8F0">Java</text>
+    <text x="85" y="246" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#E2E8F0">JS</text>
+    <text x="131" y="246" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#E2E8F0">HTML</text>
+    <text x="177" y="246" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#E2E8F0">C++</text>
+    <text x="223" y="246" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#E2E8F0">Rust</text>
+    <text x="269" y="246" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#E2E8F0">Py</text>
   </g>
 </svg>
