@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" alt="Yunus Emre Vurgun — Pixel-Art Cyber Penguin and 205-Repo Neon Logits" width="100%"/>
+<img src="assets/hero-v2.svg" alt="Yunus Emre Vurgun — Pixel-Art Cyber Penguin and 205-Repo Neon Logits" width="100%"/>
 
 <br/><br/>
 
 <p>
-  <a href="https://www.yunusemrevurgun.com"><img src="https://img.shields.io/badge/Website-yunusemrevurgun.com-0E7490?style=for-the-badge&labelColor=090D18" alt="Website"/></a>
-  <a href="https://github.com/yunusemrejr/CTapJ"><img src="https://img.shields.io/badge/Featured-CTapJ%20(Pure%20C17)-B45309?style=for-the-badge&labelColor=090D18&logo=c&logoColor=FFD026" alt="CTapJ"/></a>
-  <a href="https://huggingface.co/yunusemrejr/GemmaClaim-270M"><img src="https://img.shields.io/badge/Hugging%20Face-GemmaClaim--270M-BE185D?style=for-the-badge&labelColor=090D18&logo=huggingface&logoColor=FF2E93" alt="GemmaClaim-270M"/></a>
-  <a href="./MORE.md"><img src="https://img.shields.io/badge/Archive-All%20Projects-6D28D9?style=for-the-badge&labelColor=090D18" alt="All Projects"/></a>
+  <a href="https://www.yunusemrevurgun.com"><img src="https://img.shields.io/badge/Website-yunusemrevurgun.com-0C4A6E?style=for-the-badge&labelColor=090D18" alt="Website"/></a>
+  <a href="https://github.com/yunusemrejr/CTapJ"><img src="https://img.shields.io/badge/Featured-CTapJ%20(Pure%20C17)-78350F?style=for-the-badge&labelColor=090D18&logo=c&logoColor=FFD026" alt="CTapJ"/></a>
+  <a href="https://huggingface.co/yunusemrejr/GemmaClaim-270M"><img src="https://img.shields.io/badge/Hugging%20Face-GemmaClaim--270M-831843?style=for-the-badge&labelColor=090D18&logo=huggingface&logoColor=FF2E93" alt="GemmaClaim-270M"/></a>
 </p>
 
 </div>
@@ -19,14 +18,11 @@
 
 ## Flagship Builds
 
-Click any card to open the repository.
-
 <div align="center">
-  <a href="https://github.com/yunusemrejr/CTapJ"><img src="assets/card-ctapj.svg" alt="CTapJ — Pure C17 Linux App Maker (~1 MB, 0 deps)" width="49%"/></a>
-  <a href="https://github.com/yunusemrejr/AskMe"><img src="assets/card-askme.svg" alt="AskMe — Pure Rust Multimodal Local Search (830 KB, 0 crates)" width="49%"/></a>
-  <br/>
-  <a href="https://github.com/yunusemrejr/yunuspi"><img src="assets/card-yunuspi.svg" alt="YunusPi — Independent Agentic Coding Harness (JS, WASM, C++)" width="49%"/></a>
-  <a href="https://github.com/yunusemrejr/FreakyChat"><img src="assets/card-freakychat.svg" alt="FreakyChat — C++20 SIMD + Rust Animated Linux TUI for Edge LLMs" width="49%"/></a>
+  <a href="https://github.com/yunusemrejr/CTapJ"><img src="assets/card-ctapj.svg" alt="CTapJ — Pure C17 Linux App Maker (~1 MB, 0 deps)" width="410"/></a>
+  <a href="https://github.com/yunusemrejr/AskMe"><img src="assets/card-askme.svg" alt="AskMe — Pure Rust Multimodal Local Search (830 KB, 0 crates)" width="410"/></a>
+  <a href="https://github.com/yunusemrejr/yunuspi"><img src="assets/card-yunuspi.svg" alt="YunusPi — Independent Agentic Coding Harness (JS, WASM, C++)" width="410"/></a>
+  <a href="https://github.com/yunusemrejr/FreakyChat"><img src="assets/card-freakychat.svg" alt="FreakyChat — C++20 SIMD + Rust Animated Linux TUI for Edge LLMs" width="410"/></a>
 </div>
 
 <br/>
@@ -66,12 +62,10 @@ Click any card to open the repository.
 ## Industrial OT & Plant-Floor Suite
 
 <div align="center">
-  <img src="assets/plant-telemetry.svg" alt="Industrial OT & Plant-Floor Tools — 10 MIT-licensed CLIs built on plantbench" width="100%"/>
+  <a href="https://github.com/yunusemrejr/plantbench"><img src="assets/plant-v2.svg" alt="Industrial OT & Plant-Floor Tools — 10 MIT-licensed CLIs built on plantbench" width="100%"/></a>
 </div>
 
 <br/>
-
-Ten free, MIT-licensed command-line tools for plant and machine data, one question each. Each reads a file you already have and writes one self-contained HTML report (Windows, Linux, macOS). Shared library: **[plantbench](https://github.com/yunusemrejr/plantbench)** (Rust, C, and C++).
 
 | Tool | Question it answers |
 |---|---|
@@ -145,7 +139,14 @@ Ten free, MIT-licensed command-line tools for plant and machine data, one questi
 
 <div align="center">
 
-<img src="assets/footer-wave.svg" alt="Built from scratch · Zero Bloat · Open Source — yunusemrevurgun.com" width="100%"/>
+<img src="assets/footer-v2.svg" alt="Built from scratch · Zero Bloat · Open Source — yunusemrevurgun.com" width="100%"/>
+
+<br/><br/>
+
+[All Projects (MORE.md)](./MORE.md) ·
+[Website](https://www.yunusemrevurgun.com) ·
+[LinkedIn](https://linkedin.com/in/yunus-emrevurgun-49ba9a177/) ·
+[Hugging Face](https://huggingface.co/yunusemrejr)
 
 <br/><br/>
 
