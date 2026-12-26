@@ -1,71 +1,32 @@
-<div align="center">
+<a href="https://www.yunusemrevurgun.com"><img src="assets/bosphorus.svg" width="100%" alt="Yunus Emre Vurgun — a penguin coding above the Bosphorus at sunset. Visit my portfolio."></a>
 
-<img src="assets/hero-v3.svg" alt="Yunus Emre Vurgun — Pixel-Art Cyber Penguin and 205-Repo Neon Logits" width="100%"/>
+I’m Yunus, a software developer in Istanbul. I build Linux apps, run language models on ordinary laptops and write tools to find out why machines stop.
 
-<br/><br/>
+**[Portfolio](https://www.yunusemrevurgun.com)** · [Hugging Face](https://huggingface.co/yunusemrejr) · [LinkedIn](https://linkedin.com/in/yunus-emrevurgun-49ba9a177/)
 
-<p>
-  <a href="https://www.yunusemrevurgun.com"><img src="https://img.shields.io/badge/Website-yunusemrevurgun.com-0C4A6E?style=for-the-badge&labelColor=090D18" alt="Website"/></a>
-  <a href="https://github.com/yunusemrejr/CTapJ"><img src="https://img.shields.io/badge/Featured-CTapJ%20(Pure%20C17)-78350F?style=for-the-badge&labelColor=090D18&logo=c&logoColor=FFD026" alt="CTapJ"/></a>
-  <a href="https://huggingface.co/yunusemrejr/GemmaClaim-270M"><img src="https://img.shields.io/badge/Hugging%20Face-GemmaClaim--270M-831843?style=for-the-badge&labelColor=090D18&logo=huggingface&logoColor=FF2E93" alt="GemmaClaim-270M"/></a>
+## Selected work
+
+<p align="center">
+  <a href="https://github.com/yunusemrejr/CTapJ"><picture><source media="(min-width: 1100px), (min-width: 690px) and (max-width: 767px)" srcset="assets/key-wide.svg"><img src="assets/key.svg" width="100%" alt="CTapJ — Visual app builder for nine languages. C17, Linux, X11 and Wayland."></picture></a>
+  <a href="https://github.com/yunusemrejr/AskMe"><img src="assets/owl.svg" width="418" alt="AskMe — Search local files down to the page, video frame or audio clip. Rust, C11, AVX2 and FMA."></a>
+  <a href="https://github.com/yunusemrejr/yunuspi"><img src="assets/pie.svg" width="418" alt="YunusPi — Desktop and command-line coding agent with project memory. JavaScript, Node.js and Electron."></a>
+  <a href="https://github.com/yunusemrejr/FreakyChat"><img src="assets/terminal.svg" width="418" alt="FreakyChat — Local language models in a Linux terminal using CPU inference. C++20, Rust and SIMD."></a>
+  <a href="https://github.com/yunusemrejr/the-nerd-game"><img src="assets/island.svg" width="418" alt="The Nerd Game — Draw functions to cross a winter island. Rust, WebAssembly and WebGL2."></a>
 </p>
 
-</div>
+[Play The Nerd Game in your browser](https://yunusemrejr.github.io/the-nerd-game/)
 
----
+## On the factory floor
 
-## Flagship Builds
+  <a href="https://github.com/yunusemrejr/plantbench"><picture><source media="(min-width: 1100px), (min-width: 690px) and (max-width: 767px)" srcset="assets/scope-wide.svg"><img src="assets/scope.svg" width="100%" alt="plantbench — Ten tools to investigate plant trips and slow machine cycles. Rust, C and C++."></picture></a>
 
-<div align="center">
-  <a href="https://github.com/yunusemrejr/CTapJ"><img src="assets/card-ctapj.svg" alt="CTapJ — Pure C17 Linux App Maker (~1 MB, 0 deps)" width="410"/></a>
-  <a href="https://github.com/yunusemrejr/AskMe"><img src="assets/card-askme.svg" alt="AskMe — Pure Rust Multimodal Local Search (830 KB, 0 crates)" width="410"/></a>
-  <a href="https://github.com/yunusemrejr/yunuspi"><img src="assets/card-yunuspi.svg" alt="YunusPi — Independent Agentic Coding Harness (JS, WASM, C++)" width="410"/></a>
-  <a href="https://github.com/yunusemrejr/FreakyChat"><img src="assets/card-freakychat.svg" alt="FreakyChat — C++20 SIMD + Rust Animated Linux TUI for Edge LLMs" width="410"/></a>
-</div>
-
-<br/>
-
-### More Selected Systems, AI/ML & Linux Builds
-
-| Project & Stack | Focus |
-|---|---|
-| **[computer-watch](https://github.com/yunusemrejr/computer-watch)** · `Pure C` | Linux-native system monitor with an early-2000s minimalist GUI (*Penguin Apps*) |
-| **[networkpanda](https://github.com/yunusemrejr/networkpanda)** · `Rust / C / C++` | Cyberpunk Linux network monitor and traffic classifier with built-in ML |
-| **[PocketHarness](https://github.com/yunusemrejr/pocketharness)** · `Pure C++` | Pocket-sized Linux-native agentic coding harness |
-| **[Franok](https://github.com/yunusemrejr/Franok)** · `Python / WASM` | English–Turkish language model trained from scratch, with WASM runtime & Ubuntu chat app |
-| **[MATSIMU](https://github.com/yunusemrejr/matsimu)** · `C++17` | High-performance molecular dynamics simulation engine |
-| **[MemGuard](https://github.com/yunusemrejr/memguard)** · `C / C++` | Memory tracking, limiting, and protection library |
-| **[FinetuneYuno](https://github.com/yunusemrejr/FinetuneYuno)** · `Python` | Offline CPU-oriented LLM fine-tuning experiments |
-| **[GemmaClaim-270M](https://huggingface.co/yunusemrejr/GemmaClaim-270M)** · `Gemma / ML` | Small claim-analysis language model |
+If a machine stops at 3 a.m., I want to know **which signal changed first**. [tripsleuth](https://github.com/yunusemrejr/tripsleuth) looks for the earliest change in a recording. If two logs disagree about the time, [clockmend](https://github.com/yunusemrejr/clockmend) estimates how far their clocks are apart.
 
 <details>
-<summary><strong>Games, hardware &amp; low-level experiments</strong></summary>
-
-<br/>
-
-- **[the-nerd-game](https://github.com/yunusemrejr/the-nerd-game)** — 3D adventure where math, physics, and CS are the island (Rust + WASM + WebGL2, all assets synthesized in code)
-- **[onehour](https://github.com/yunusemrejr/onehour)** — Linux-native low-resource Zero Hour-inspired strategy game (C++)
-- **[cpp-neural-net-from-scratch](https://github.com/yunusemrejr/cpp-neural-net-from-scratch)** — minimal neural-network implementation in C++
-- **[KepServerEX-Full-Web-API-Client](https://github.com/yunusemrejr/KepServerEX-Full-Web-API-Client)** — industrial OT web API client
-- **[anomaly_detection_c_and_cpp](https://github.com/yunusemrejr/anomaly_detection_c_and_cpp)** — lightweight anomaly-detection experiments
-- **[awesome-data-quality](https://github.com/yunusemrejr/awesome-data-quality)** · **[awesome-structured-text](https://github.com/yunusemrejr/awesome-structured-text)** — curated engineering lists
-- **[Assembly](https://github.com/yunusemrejr/Assembly)** · **[PhysicalCircuits](https://github.com/yunusemrejr/PhysicalCircuits)** · **[CircuitsWithDigitalWorks](https://github.com/yunusemrejr/CircuitsWithDigitalWorks)** — low-level &amp; digital hardware work
-
-</details>
-
----
-
-## Industrial OT & Plant-Floor Suite
-
-<div align="center">
-  <a href="https://github.com/yunusemrejr/plantbench"><img src="assets/plant-v2.svg" alt="Industrial OT & Plant-Floor Tools — 10 MIT-licensed CLIs built on plantbench" width="100%"/></a>
-</div>
-
-<br/>
+<summary><strong>Eight more plantbench tools</strong></summary>
 
 | Tool | Question it answers |
 |---|---|
-| **[tripsleuth](https://github.com/yunusemrejr/tripsleuth)** | After a plant trip, which measurement went wrong first? |
 | **[stepdrift](https://github.com/yunusemrejr/stepdrift)** | Which step of the machine cycle is getting slower? |
 | **[swingtune](https://github.com/yunusemrejr/swingtune)** | Which historian compression deadband is safe for each tag? |
 | **[fit2st](https://github.com/yunusemrejr/fit2st)** | Can past data become readable IEC 61131-3 Structured Text for a PLC? |
@@ -74,15 +35,31 @@
 | **[taggrammar](https://github.com/yunusemrejr/taggrammar)** | Which tag names break the naming pattern, and which old name is which new one? |
 | **[trialscout](https://github.com/yunusemrejr/trialscout)** | Which machine settings should I try next? |
 | **[tagtwins](https://github.com/yunusemrejr/tagtwins)** | Which tags read the same sensor under two names? |
-| **[clockmend](https://github.com/yunusemrejr/clockmend)** | How far apart are the clocks of two recordings? |
 
----
+</details>
 
-## Recent Repositories
+## Other projects
 
-<sub>Automatically refreshed by GitHub Actions.</sub>
+**Local models** · [Franok](https://github.com/yunusemrejr/Franok) runs English and Turkish models in the browser and on Ubuntu. [GemmaClaim-270M](https://huggingface.co/yunusemrejr/GemmaClaim-270M) focuses on claims in text.
 
-<br/>
+**Linux tools** · [computer-watch](https://github.com/yunusemrejr/computer-watch) shows system activity in a compact C desktop app. [networkpanda](https://github.com/yunusemrejr/networkpanda) classifies network traffic.
+
+<details>
+<summary><strong>Simulation, games, hardware and other experiments</strong></summary>
+
+- [MATSIMU](https://github.com/yunusemrejr/matsimu) · Molecular dynamics in C++17
+- [One Hour](https://github.com/yunusemrejr/onehour) · Real-time strategy for Linux
+- [PocketHarness](https://github.com/yunusemrejr/pocketharness) · A small coding agent in C++
+- [MemGuard](https://github.com/yunusemrejr/memguard) · Memory tracking and limits
+- [FinetuneYuno](https://github.com/yunusemrejr/FinetuneYuno) · CPU fine-tuning experiments
+- [A neural network from scratch](https://github.com/yunusemrejr/cpp-neural-net-from-scratch) · [Anomaly detection in C and C++](https://github.com/yunusemrejr/anomaly_detection_c_and_cpp)
+- [KepServerEX API client](https://github.com/yunusemrejr/KepServerEX-Full-Web-API-Client) · [Structured Text resources](https://github.com/yunusemrejr/awesome-structured-text) · [Data quality resources](https://github.com/yunusemrejr/awesome-data-quality)
+- [Assembly](https://github.com/yunusemrejr/Assembly) · [Physical circuits](https://github.com/yunusemrejr/PhysicalCircuits) · [Digital Works](https://github.com/yunusemrejr/CircuitsWithDigitalWorks)
+
+</details>
+
+<details>
+<summary><strong>Recent repositories and updates</strong></summary>
 
 <!-- RECENT_UPDATED_START -->
 **Recently Updated** (last 8 by push date)
@@ -116,32 +93,8 @@
 | [awesome-structured-text](https://github.com/yunusemrejr/awesome-structured-text) | A curated list of awesome structured text (IEC 61131-3) resources. | N/A | 0 | 2026-12-02 |
 <!-- RECENT_CREATED_END -->
 
+</details>
+
 ---
 
-## GitHub Telemetry & Activity
-
-<div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yunusemrejr&theme=tokyonight" alt="GitHub profile details" width="660"/>
-<br/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yunusemrejr&theme=tokyonight" alt="Repositories by language" width="326"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yunusemrejr&theme=tokyonight" alt="Commits by language" width="326"/>
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="assets/footer-v2.svg" alt="Built from scratch · Zero Bloat · Open Source — yunusemrevurgun.com" width="100%"/>
-
-<br/><br/>
-
-[All Projects (MORE.md)](./MORE.md) ·
-[Website](https://www.yunusemrevurgun.com) ·
-[LinkedIn](https://linkedin.com/in/yunus-emrevurgun-49ba9a177/) ·
-[Hugging Face](https://huggingface.co/yunusemrejr)
-
-<br/><br/>
-
-<sub><!-- PROFILE_UPDATED_START -->Profile data updated: 2026-12-26<!-- PROFILE_UPDATED_END --></sub>
-
-</div>
+**[Browse all repositories](https://github.com/yunusemrejr?tab=repositories)** · [Project archive](./MORE.md)
