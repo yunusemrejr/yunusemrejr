@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 172" width="360" height="172" role="img" aria-labelledby="title">
+<title id="title">YAVER · C++20   ·   Looped 3B   ·   Voice — Offline-first C++20 local AI agent with a looped 3B model, continuous memory and robotic English voice.</title>
+<style>
+.pupil{animation:scan 5.6s infinite}
+@keyframes scan{0%,18%,84%,100%{transform:none}24%,44%{transform:translate(-3px,0)}52%,74%{transform:translate(3px,-1px)}}
+.wave{animation:blip 2.4s ease-in-out infinite}
+@keyframes blip{0%,100%{opacity:.25;transform:scaleY(.7)}50%{opacity:1;transform:scaleY(1)}}
+.wave-b{transform-origin:338px 70px;animation-delay:.35s}
+.wave-a{transform-origin:332px 70px;animation-delay:0s}
+text{letter-spacing:-.25px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="360" height="172" rx="0" fill="#f1f0eb"/>
+<path aria-label="YAVER" fill="#211f39" d="M27.4 47V37.6L18.8 23H26.1L30.6 31.6H30.8L35.3 23H42.4L33.8 37.6V47ZM40.8 47L49.1 23H57L65.3 47H58.3L57.1 43.1H48.8L47.6 47ZM50.1 38.3H55.8L53.1 29.1H52.9ZM71.6 47L63.5 23H70.6L75.4 39.2H75.6L80.4 23H87.3L79.2 47ZM89.2 47V23H107.2V28.1H95.5V32.4H105.8V37.3H95.5V41.9H107.5V47ZM110.2 47V23H122.4Q126.9 23 129.2 24.9Q131.6 26.8 131.6 30.6Q131.6 33.1 130.4 34.8Q129.2 36.6 127 37.4L132.1 47H125L120.7 38.3H116.5V47ZM116.5 33.4H121.4Q123.3 33.4 124.2 32.7Q125.1 32 125.1 30.6Q125.1 29.3 124.2 28.6Q123.3 28 121.4 28H116.5Z"/>
+<path fill="#211f39" d="M329 19h13v13h-2.5v-8.7l-12 12-1.8-1.8 12-12H329z"/>
+<ellipse cx="283" cy="118" rx="34" ry="5" fill="#cccac4"/>
+<path fill="#211f39" stroke="#211f39" stroke-width="3" stroke-linejoin="round" d="M261 62L252 44L269 52L273 33L285 48L296 34L299 52L314 45L307 64Z"/>
+<path fill="#FF2A9D" d="M263 60L255 46L270 53L274 36L285 50L295 37L298 54L311 47L304 62Z"/>
+<path fill="#ff6ec4" d="M271 54L274 39L281 49L276 57ZM287 50L294 40L296 52L289 56Z"/>
+<path fill="#c41275" d="M259 50L266 59L262 60ZM298 54L308 49L303 60Z"/>
+<path fill="#211f39" d="M256 105L248 112L251 118H267L271 107ZM295 107L299 118H315L318 112L310 105Z"/>
+<path fill="#39FF14" stroke="#211f39" stroke-width="3" stroke-linejoin="round" d="M257 109L252 114L254 116H266L269 109ZM297 109L300 116H312L314 114L309 109Z"/>
+<path fill="#211f39" d="M252 84L240 88L237 97L244 102L255 96ZM314 84L326 88L329 97L322 102L311 96Z"/>
+<path fill="#39FF14" stroke="#211f39" stroke-width="2.5" stroke-linejoin="round" d="M253 87L243 90L241 96L246 99L255 93ZM313 87L323 90L325 96L320 99L311 93Z"/>
+<path fill="#211f39" d="M250 79Q250 53 283 53Q316 53 316 79Q316 102 303 111Q294 116 283 116Q272 116 263 111Q250 102 250 79Z"/>
+<path fill="#39FF14" d="M254 79Q254 57 283 57Q312 57 312 79Q312 99 300 108Q292 112 283 112Q274 112 266 108Q254 99 254 79Z"/>
+<path fill="#8cff66" d="M258 74Q260 59 283 58Q296 58 304 64Q292 61 278 63Q264 66 258 78Z"/>
+<path fill="#28bd0d" d="M256 90Q268 106 286 106Q302 106 311 92Q309 104 298 110Q284 115 268 109Q258 103 256 90Z"/>
+<circle cx="283" cy="79" r="18" fill="#211f39"/>
+<circle cx="283" cy="79" r="14.5" fill="#fffdf2"/>
+<circle cx="283" cy="79" r="10.5" fill="#FF7A00"/>
+<circle cx="283" cy="79" r="10.5" fill="none" stroke="#c85300" stroke-width="1.5"/>
+<g class="pupil"><circle cx="283" cy="79" r="5.2" fill="#211f39"/><circle cx="280.5" cy="76.5" r="2.1" fill="#ffffff"/><circle cx="286" cy="82" r="1" fill="#ffd299"/></g>
+<rect x="273" y="100" width="20" height="5" rx="2.5" fill="#211f39"/>
+<rect x="277" y="101.5" width="3" height="2" fill="#39FF14"/>
+<rect x="281.5" y="101.5" width="3" height="2" fill="#39FF14"/>
+<rect x="286" y="101.5" width="3" height="2" fill="#39FF14"/>
+<rect class="wave wave-a" x="330" y="64" width="3" height="12" rx="1.5" fill="#FF2A9D"/>
+<rect class="wave wave-b" x="336" y="59" width="3" height="22" rx="1.5" fill="#FF7A00"/>
+<text x="20" y="77" font-family="Host Grotesk, Archivo, Arial, Liberation Sans, sans-serif" font-size="17" font-weight="500" fill="#211f39">Offline-first local AI</text><text x="20" y="97" font-family="Host Grotesk, Archivo, Arial, Liberation Sans, sans-serif" font-size="17" font-weight="500" fill="#211f39">agent with memory</text><text x="20" y="117" font-family="Host Grotesk, Archivo, Arial, Liberation Sans, sans-serif" font-size="17" font-weight="500" fill="#211f39">and robotic voice.</text><rect x="20" y="130" width="320" height="1" rx="0" fill="#cccac4"/><g transform="translate(20 140) scale(1)"><path fill="#211f39" d="M9 0l9 4.5v10L9 19l-9-5V5Z"/><text x="3" y="14" font-family="Host Grotesk, Archivo, Arial, Liberation Sans, sans-serif" font-size="13" font-weight="800" fill="#f1f0eb">C</text><rect x="12" y="7" width="6" height="5" rx="0" fill="#211f39"/><text x="11" y="11.5" font-family="Host Grotesk, Archivo, Arial, Liberation Sans, sans-serif" font-size="6" font-weight="700" fill="#f1f0eb">++</text></g><text x="46" y="156" font-family="Host Grotesk, Archivo, Arial, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#211f39">C++20   ·   Looped 3B   ·   Voice</text>
+</svg>

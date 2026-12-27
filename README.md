@@ -8,6 +8,7 @@ I’m Yunus, a software developer in Istanbul. I build Linux apps, run language 
 
 <p align="center">
   <a href="https://github.com/yunusemrejr/CTapJ"><picture><source media="(min-width: 1100px), (min-width: 690px) and (max-width: 767px)" srcset="assets/key-wide.svg"><img src="assets/key.svg" width="100%" alt="CTapJ — Visual app builder for nine languages. C17, Linux, X11 and Wayland."></picture></a>
+  <a href="https://github.com/yunusemrejr/yaver"><img src="assets/yaver.svg" width="418" alt="YAVER — Offline-first C++20 local AI agent with a looped 3B model, continuous memory and robotic English voice."></a>
   <a href="https://github.com/yunusemrejr/AskMe"><img src="assets/owl.svg" width="418" alt="AskMe — Search local files down to the page, video frame or audio clip. Rust, C11, AVX2 and FMA."></a>
   <a href="https://github.com/yunusemrejr/yunuspi"><img src="assets/pie.svg" width="418" alt="YunusPi — Desktop and command-line coding agent with project memory. JavaScript, Node.js and Electron."></a>
   <a href="https://github.com/yunusemrejr/FreakyChat"><img src="assets/terminal.svg" width="418" alt="FreakyChat — Local language models in a Linux terminal using CPU inference. C++20, Rust and SIMD."></a>
@@ -40,7 +41,7 @@ If a machine stops at 3 a.m., I want to know **which signal changed first**. [tr
 
 ## Other projects
 
-**Local models** · [Franok](https://github.com/yunusemrejr/Franok) runs English and Turkish models in the browser and on Ubuntu. [GemmaClaim-270M](https://huggingface.co/yunusemrejr/GemmaClaim-270M) focuses on claims in text.
+**Local models** · [YAVER](https://github.com/yunusemrejr/yaver) is an offline-first C++20 local AI agent with a looped 3B model, continuous memory and robotic English voice ([page](https://www.yunusemrevurgun.com/yaver) · [Hugging Face](https://huggingface.co/yunusemrejr/YAVER-Looped-3B-Q4-DynamicML-DynamicLoRA-ContinuousContext) · [ModelScope](https://www.modelscope.ai/models/yunusemrejr/YAVER-Looped-3B-Q4-DynamicML-DynamicLoRA-ContinuousContext)). [Franok](https://github.com/yunusemrejr/Franok) runs English and Turkish models in the browser and on Ubuntu. [GemmaClaim-270M](https://huggingface.co/yunusemrejr/GemmaClaim-270M) focuses on claims in text.
 
 **Linux tools** · [computer-watch](https://github.com/yunusemrejr/computer-watch) shows system activity in a compact C desktop app. [networkpanda](https://github.com/yunusemrejr/networkpanda) classifies network traffic.
 
