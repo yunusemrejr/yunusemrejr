@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 172" width="360" height="172" role="img" aria-labelledby="title desc">
+<title id="title">Makorin · C++20 · Linux · MCP</title>
+<desc id="desc">A fox follows three tasks through a branching terminal prompt. Makorin is a terminal coding agent with parallel workers and resumable sessions.</desc>
+<style>
+text{font-family:Archivo,"Liberation Sans",Arial,sans-serif;fill:#211f39;letter-spacing:-.25px}
+.face{transform-origin:279px 70px;animation:tilt 6s ease-in-out infinite}
+.eyes{transform-origin:280px 69px;animation:blink 6s infinite}
+.work{stroke-dasharray:8 120;animation:route 3s ease-in-out infinite}
+.right{animation-delay:.36s}
+.center{animation-delay:.18s}
+@keyframes route{0%,12%{stroke-dashoffset:14}77%,100%{stroke-dashoffset:-98}}
+@keyframes blink{0%,23%,27%,79%,83%,100%{transform:scaleY(1)}25%,81%{transform:scaleY(.08)}}
+@keyframes tilt{0%,12%,50%,100%{transform:none}19%,39%{transform:rotate(-6deg) translate(-2px,1px)}65%,79%{transform:rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.work{display:none}}
+</style>
+<path fill="#f1f0eb" d="M0 0h360v172H0z"/>
+<path fill="#211f39" d="M329 19h13v13h-2.5v-8.7l-12 12-1.8-1.8 12-12H329z"/>
+<text x="19" y="47" font-size="33" font-weight="900" stroke="#211f39" stroke-width="1.25" style="letter-spacing:-1.3px">Makorin</text>
+<g font-size="17" font-weight="500">
+<text x="20" y="77">Run coding agents</text>
+<text x="20" y="97">in parallel. Resume</text>
+<text x="20" y="117">from your terminal.</text>
+</g>
+<g transform="translate(-8 0)" stroke="#211f39" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M280 78v23h-35v12m35-12h35v12m-35-12v12"/>
+<g stroke="#10a591" stroke-width="4"><path class="work" d="M280 78v23h-35v12"/><path class="work right" d="M280 78v23h35v12"/><path class="work center" d="M280 78v35"/></g>
+<g fill="#ffb04c"><circle cx="245" cy="114" r="5"/><circle cx="280" cy="114" r="5"/><circle cx="315" cy="114" r="5"/></g>
+<g class="face">
+<path fill="#20b7a3" stroke-width="4" d="M237 28l26 17h34l25-17-3 35 7 12-21 6-25 13-25-13-21-6 7-12z"/>
+<path stroke="none" fill="#167e7e" d="M280 46h17l23-15-3 33 6 10-19 5-24 13z"/>
+<path fill="#ffb04c" stroke-width="2.5" d="M244 40l13 9-11 8zM315 40l-13 9 11 8z"/>
+<path stroke="none" fill="#fff4dc" d="M238 74l16-7 14 6 12 10 12-10 14-6 16 7-19 5-23 13-24-13z"/>
+<g class="eyes" stroke-width="4"><path d="M254 61l10 7-10 6M291 73h13"/></g>
+<path fill="#211f39" d="M275 81h10l-5 5z"/>
+</g>
+</g>
+<path fill="#cccac4" d="M20 130h320v1H20z"/>
+<g transform="translate(20 140)"><path fill="#211f39" d="M9 0l9 4.5v10L9 19l-9-5V5Z"/><text x="3" y="14" font-size="13" font-weight="800" style="fill:#f1f0eb">C</text><path fill="#211f39" d="M12 7h6v5h-6z"/><text x="11" y="11.5" font-size="6" font-weight="700" style="fill:#f1f0eb">++</text></g>
+<text x="46" y="156" font-size="17" font-weight="700">C++20 · Linux · MCP</text>
+</svg>
