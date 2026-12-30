@@ -68,14 +68,14 @@ If a machine stops at 3 a.m., I want to know **which signal changed first**. [tr
 
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
+| [makorin](https://github.com/yunusemrejr/makorin) | - | C++ | 0 | 2026-12-30 |
+| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-30 |
+| [TaskDetective](https://github.com/yunusemrejr/TaskDetective) | Native Linux C + GTK3 task monitor that groups related processes by app, tracks hardware, and flags runaway tasks with warning banners. | C | 0 | 2026-12-30 |
+| [pocketharness](https://github.com/yunusemrejr/pocketharness) | pocket-size agentic harness. super small. Written in pure C++. For Linux. | C++ | 4 | 2026-12-30 |
 | [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-29 |
-| [makorin](https://github.com/yunusemrejr/makorin) | - | C++ | 0 | 2026-12-29 |
-| [pocketharness](https://github.com/yunusemrejr/pocketharness) | pocket-size agentic harness. super small. Written in pure C++. For Linux. | C++ | 4 | 2026-12-29 |
 | [the-nerd-game](https://github.com/yunusemrejr/the-nerd-game) | A free, open-source 3D adventure where the math, physics and computer science are the island. Rust + WebAssembly + WebGL2, every sound, shape and font made in code. | Rust | 0 | 2026-12-29 |
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-29 |
 | [AskMe](https://github.com/yunusemrejr/AskMe) | Compact, zero-dependency Rust multimodal local search desktop app with custom edge neural networks. | Rust | 0 | 2026-12-29 |
 | [plantbench](https://github.com/yunusemrejr/plantbench) | Shared foundation of ten small plant-floor tools: plant CSV reader, numerics in C and C++, self-contained HTML reports. | Rust | 1 | 2026-12-29 |
-| [CTapJ](https://github.com/yunusemrejr/CTapJ) | Zero-dependency native Linux app maker in 9,021 lines of pure C17 (~1 MB binary) — generate Web, Desktop, Multi-platform, TUI & CLI apps in 9 languages with a live WYSIWYG desig... | C | 0 | 2026-12-29 |
 <!-- RECENT_UPDATED_END -->
 
 <br/>
@@ -85,6 +85,7 @@ If a machine stops at 3 a.m., I want to know **which signal changed first**. [tr
 
 | 📁 Repo | Description | Language | ⭐ | Created |
 |---------|-------------|----------|----|---------|
+| [TaskDetective](https://github.com/yunusemrejr/TaskDetective) | Native Linux C + GTK3 task monitor that groups related processes by app, tracks hardware, and flags runaway tasks with warning banners. | C | 0 | 2026-12-30 |
 | [makorin](https://github.com/yunusemrejr/makorin) | - | C++ | 0 | 2026-12-29 |
 | [yaver](https://github.com/yunusemrejr/yaver) | YAVER — Yunus's Agent for Verification, Execution and Research. Offline-first pure C++20 AI assistant with custom AVX2 looped-3B runtime, animated TUI, continuous Jarvis memory,... | C++ | 0 | 2026-12-27 |
 | [emailautomation-local](https://github.com/yunusemrejr/emailautomation-local) | ASP Otomasyon internal email automation, Odoo & ASP BI reporting scheduler (emailautomation.local) | N/A | 0 | 2026-12-26 |
@@ -92,7 +93,6 @@ If a machine stops at 3 a.m., I want to know **which signal changed first**. [tr
 | [AskMe](https://github.com/yunusemrejr/AskMe) | Compact, zero-dependency Rust multimodal local search desktop app with custom edge neural networks. | Rust | 0 | 2026-12-25 |
 | [computer-watch](https://github.com/yunusemrejr/computer-watch) | Linux-native pure C system monitor with an early-2000s minimalist GUI (Penguin Apps collection) | C | 0 | 2026-12-25 |
 | [networkpanda](https://github.com/yunusemrejr/networkpanda) | Cyberpunk Linux network monitor and traffic classifier with built-in ML. Rust + C + C++. | Rust | 0 | 2026-12-14 |
-| [FreakyChat](https://github.com/yunusemrejr/FreakyChat) | Minimalist, colorful, animated Linux TUI chat app with a custom C++20 SIMD + Rust engine for Ryzen CPU edge models (Basil-1B diffusion & Nanbeige4.3-3B looped) | Rust | 0 | 2026-12-10 |
 <!-- RECENT_CREATED_END -->
 
 </details>
