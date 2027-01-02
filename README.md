@@ -68,12 +68,12 @@ If a machine stops at 3 a.m., I want to know **which signal changed first**. [tr
 
 | 📁 Repo | Description | Language | ⭐ | Updated |
 |---------|-------------|----------|----|---------|
-| [makorin](https://github.com/yunusemrejr/makorin) | - | C++ | 0 | 2026-12-31 |
-| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2026-12-31 |
-| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2026-12-31 |
+| [makorin](https://github.com/yunusemrejr/makorin) | - | C++ | 0 | 2027-01-02 |
+| [pocketharness](https://github.com/yunusemrejr/pocketharness) | pocket-size agentic harness. super small. Written in pure C++. For Linux. | C++ | 4 | 2027-01-01 |
+| [yunuspi](https://github.com/yunusemrejr/yunuspi) | An independent coding agent with a desktop workspace and a command line. Runs the model you choose with coding, browser, research and media tools, project memory, subagents and ... | JavaScript | 3 | 2027-01-01 |
+| [yunusemrejr](https://github.com/yunusemrejr/yunusemrejr) | - | N/A | 1 | 2027-01-01 |
 | [networkpanda](https://github.com/yunusemrejr/networkpanda) | Cyberpunk Linux network monitor and traffic classifier with built-in ML. Rust + C + C++. | Rust | 0 | 2026-12-30 |
 | [TaskDetective](https://github.com/yunusemrejr/TaskDetective) | Native Linux C + GTK3 task monitor that groups related processes by app, tracks hardware, and flags runaway tasks with warning banners. | C | 0 | 2026-12-30 |
-| [pocketharness](https://github.com/yunusemrejr/pocketharness) | pocket-size agentic harness. super small. Written in pure C++. For Linux. | C++ | 4 | 2026-12-30 |
 | [the-nerd-game](https://github.com/yunusemrejr/the-nerd-game) | A free, open-source 3D adventure where the math, physics and computer science are the island. Rust + WebAssembly + WebGL2, every sound, shape and font made in code. | Rust | 0 | 2026-12-29 |
 | [AskMe](https://github.com/yunusemrejr/AskMe) | Compact, zero-dependency Rust multimodal local search desktop app with custom edge neural networks. | Rust | 0 | 2026-12-29 |
 <!-- RECENT_UPDATED_END -->
